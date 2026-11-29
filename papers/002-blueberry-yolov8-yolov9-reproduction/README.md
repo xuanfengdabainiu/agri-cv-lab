@@ -16,6 +16,11 @@ The target is to reproduce the paper's main workflow as closely as possible:
 - compute Blue fruit percentage RMSE
 - compare reproduced results with the paper
 
+Achieved scope:
+
+- A first-stage local reproduction on a fixed seed-42 split, not an exact reproduction of the paper.
+- The official split was never published, and the paper's 2560 and 3520 image sizes do not fit the 8 GB laptop GPU.
+
 ## Paper
 
 - Title: Canopy Image-based Blueberry Detection by YOLOv8 and YOLOv9
@@ -26,7 +31,9 @@ The target is to reproduce the paper's main workflow as closely as possible:
 
 ## Status
 
-`local split prepared`
+`done` for the first-stage local scope.
+
+The YOLOv8l 1920 local reproduction is complete and archived, together with the counting and Blue-percentage application metrics. The paper's 2560 and 3520 image sizes were not run because they exceed the available GPU memory, and YOLOv9-c was only reachable as a 640 smoke test. Continuing this paper locally would be hardware tuning rather than new science, so the project is closed at this scope and kept as a workflow reference.
 
 ## Why This Paper
 
@@ -80,16 +87,38 @@ Current local dataset status:
 
 The official `train2017.0`, `val2017.0`, and `test2017.0` split folders were not included in the released Zenodo archive. For the first reproduction, this project uses a fixed local split with seed `42`.
 
-## Planned Runs
+## Runs
 
-| Run | Model | Image Size | Purpose |
+| Run | Model | Image Size | Outcome |
 |---|---|---:|---|
-| inspect-dataset | - | - | Inspect official dataset structure, labels, and split. |
-| reproduce-yolov8l-2560 | YOLOv8l | 2560 | Reproduce main YOLOv8l high-resolution experiment. |
-| reproduce-yolov9c-2560 | YOLOv9-c | 2560 | Reproduce main YOLOv9-c high-resolution experiment. |
-| reproduce-yolov8l-3520 | YOLOv8l | 3520 | Reproduce the highest-resolution YOLOv8l result if hardware allows. |
+| inspect-dataset | - | - | Done. Dataset structure, label format, and split availability were checked. |
+| yolov8l-1920-e20-b1-local-seed42 | YOLOv8l | 1920 | Done. 20-epoch training, validation mAP50 0.75591. |
+| yolov8l-1920-e50-b1-local-seed42 | YOLOv8l | 1920 | Done. 50-epoch training, best run of this project. |
+| yolov8l-2560-e20-b1-local-seed42 | YOLOv8l | 2560 | Stopped before epoch 1 because of GPU memory pressure. |
+| smoke-yolov9c-640-e1-b1-local-seed42-final | YOLOv9-c | 640 | Done as a smoke test; peak GPU memory about 4.06 GB. |
+| smoke-yolov9c-1920-e1-b1-local-seed42 | YOLOv9-c | 1920 | Failed with CUDA out of memory; needed about 12.4 GB. |
+| reproduce-yolov8l-2560 | YOLOv8l | 2560 | Not run; the paper's main setting does not fit this GPU. |
+| reproduce-yolov8l-3520 | YOLOv8l | 3520 | Not run; the paper's highest setting does not fit this GPU. |
+| reproduce-yolov9c-2560 | YOLOv9-c | 2560 | Not run; YOLOv9-c at 1920 already does not fit. |
 
 If the laptop GPU cannot fit the paper's exact settings, the reproduction log must record the limitation clearly and use the closest possible batch size or image size.
+
+## Local Results
+
+Best run: `yolov8l-1920-e50-b1-local-seed42`, evaluated on the local seed-42 test split.
+
+| Eval split | Precision | Recall | mAP50 | mAP50-95 | Counting RMSE | Blue Percentage RMSE |
+|---|---:|---:|---:|---:|---:|---:|
+| val (best epoch 48) | 0.86003 | 0.77750 | 0.86768 | 0.56141 | - | - |
+| test | 0.88500 | 0.83100 | 0.89700 | 0.60500 | 6.9334 | 7.8007 |
+
+The paper reports nearly 93% mAP@50 for YOLOv8l at 3520, with about 10.4 counting RMSE and 3.62% Blue-percentage RMSE. Those numbers come from the official split and a higher image size, so they are not directly comparable to this local result.
+
+- Dataset inspection: [`results/dataset-inspection.md`](results/dataset-inspection.md)
+- Stage summary: [`results/experiment-summary.md`](results/experiment-summary.md)
+- Application metrics: [`results/application-metrics.md`](results/application-metrics.md)
+- Error analysis: [`results/error-analysis.md`](results/error-analysis.md)
+- Metrics table: [`results/metrics.md`](results/metrics.md)
 
 ## Local Paths
 
@@ -101,8 +130,8 @@ If the laptop GPU cannot fit the paper's exact settings, the reproduction log mu
 
 ## Notes
 
-- This experiment is now planned as a full reproduction, not a simplified baseline.
-- The first technical task is to inspect the Zenodo dataset files and official GitHub code to identify the exact split, label format, training parameters, and evaluation scripts.
+- The official train/val/test split was never published with the dataset, so every result here uses the fixed local seed-42 split.
+- This project is closed at the first-stage local scope. Further work on this paper needs either a larger GPU or a narrower optional experiment.
 - The environment record is stored in `configs/environment.yaml`.
 - If conversion is needed, conversion scripts should be placed in `scripts/`.
 - Every run or analysis must be recorded in `reproduction-log.md`.

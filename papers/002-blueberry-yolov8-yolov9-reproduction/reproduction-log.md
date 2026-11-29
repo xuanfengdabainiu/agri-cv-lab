@@ -686,3 +686,53 @@ Conclusion:
 
 - The project should be kept as a workflow template and reference.
 - Future work on this paper should require either a larger GPU or a narrower optional experiment.
+
+## 2026-11-29: record correction and first-stage close-out
+
+Goal:
+
+- Bring the repository records for this project in line with what was actually run.
+
+Environment:
+
+- No training or evaluation command was run in this step; this is a documentation-only correction.
+
+Commands:
+
+```text
+No model or analysis command was run.
+```
+
+Config Changes:
+
+- None. No training configuration, dataset, split, or weight was changed.
+
+Output Folder or Generated Files:
+
+- Updated: `README.md`, `paper-notes.md`, `results/metrics.md`, `docs/experiment-index.md`
+- Added: this log entry
+
+Results:
+
+- No metric changed. Every number in `results/metrics.md` is one that was already recorded in this log and in `results/experiment-summary.md`.
+- Provenance check against the raw run outputs: the two validation rows match epoch 19 of the 20-epoch run and epoch 48 of the 50-epoch run in the stored training `results.csv` on the D drive, and both are the best epoch of their run. The YOLOv9-c smoke-test row comes from the run console and differs from its stored `results.csv` by at most 0.002. The test row also comes from console output; that evaluation stored its curves and prediction labels but no `results.csv`, so it cannot be re-derived from a file.
+
+Problems:
+
+- `docs/experiment-index.md` still showed the project as `setup` with "full reproduction planned".
+- `README.md` still showed the status `local split prepared`, and its run table still listed only planned runs that never happened.
+- `results/metrics.md` carried three placeholder rows whose Date column said `planned`, and it did not record the YOLOv8l 2560 attempt or the two YOLOv9-c smoke tests.
+- The final test evaluation saved its curves and prediction labels but no `results.csv`, so the headline test metrics cannot be re-derived from a stored file.
+
+Fixes:
+
+- Set the status to `done` with the first-stage scope stated, replaced the planned-run table with the actual run list, marked the three unexecuted paper settings as `not run` with the reason in the notes column, and added the three resource-limited attempt rows.
+- Recorded the provenance of every row in `results/metrics.md` so that the file-backed numbers and the console-only numbers are distinguishable. No missing `results.csv` was reconstructed, because the original test evaluation never produced one.
+
+Conclusion:
+
+- The repository now reports what this project actually produced, and the gap between the paper settings and the local hardware limits is explicit.
+
+Next Step:
+
+- Keep this project as a workflow reference. Further work on this paper needs either a larger GPU or a narrower optional experiment.
