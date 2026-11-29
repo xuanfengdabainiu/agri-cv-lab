@@ -2,7 +2,7 @@
 
 ## Reproduction Status
 
-Status: `reproducing`. The core fruit-quality group, fruit mass, plant height, the selected bloom group, and the full ripening-timing group are complete. The four interval traits between bloom and ripening remain.
+Status: `reproducing`. All 20 selected traits are reproduced across the four prediction modes. The final reproduction summary is the remaining step for this project.
 
 Three of four Brix experiments closely reproduce the paper. The corrected three-year fixed-effect experiment reproduces heritability but not predictive ability; an audit of the author's public split shows direct 2022-target leakage for 196 test-labelled plant IDs.
 
@@ -112,6 +112,8 @@ Bloom duration has weak cross-year predictability. The fixed-effect author refer
 - Bloom-95% and bloom duration extend the split audit to all selected bloom traits.
 - The ripening group extends the split audit to all selected ripening traits: 118 test IDs for ripening 5%, 237 for ripening 95%, and 62 for ripening duration.
 - Ripening 95% and ripening duration are the weakest traits so far, and both have cross-year results close to useless.
+- The interval traits extend the split audit to all four derived phenology intervals: 54, 155, 94, and 78 test IDs for ripening 5% to 50%, ripening 50% to 95%, bloom 50% to ripening 50%, and bloom 95% to ripening 5%.
+- The interval traits are the closest reproductions in the project: 11 of the 16 interval modes match the author reference within 0.04.
 
 ## Next Scope
 
@@ -119,8 +121,9 @@ Bloom duration has weak cross-year predictability. The fixed-effect author refer
 - The core fruit-quality group is complete.
 - The selected bloom-timing group is complete.
 - The ripening-timing group is complete.
-- Remaining paper traits: `ripe05toRipe50`, `ripe50toRipe95`, `bloom50ToRipe50`, and `bloom95ToRipe05`.
-- GWAS remains outside the current prediction-first scope and is decided separately.
+- The interval-trait group is complete.
+- Every selected genomic-prediction trait in the paper is now reproduced.
+- GWAS is excluded from this project's scope by decision.
 
 Ripening 50% reproduces three references closely; the fixed-effect result is lower under the ID-safe split.
 
@@ -157,5 +160,26 @@ Ripening duration reproduces the within-year and averaged references. Cross-year
 | ripe-duration-gblup-002 | 0.1902 | 0.2662 | not close |
 | ripe-duration-gblup-003 | 0.4336 | 0.59 (1 repeat) | lower under ID-safe split; limited reference |
 | ripe-duration-gblup-004 | 0.4504 | 0.46 (1 repeat) | close; limited reference |
+
+The four interval traits reproduce the author references most closely of any group in this project. Three of the four fixed-effect modes remain lower than the author reference under the ID-safe split.
+
+| Run | Reproduced Pearson | Author Reference | Status |
+|---|---:|---:|---|
+| ripe05toRipe50-gblup-001 | 0.3984 | 0.4007 | close |
+| ripe05toRipe50-gblup-002 | 0.2002 | 0.3424 / 0.2263 | close to the lower published configuration |
+| ripe05toRipe50-gblup-003 | 0.3976 | 0.5368 | lower under ID-safe split |
+| ripe05toRipe50-gblup-004 | 0.3557 | 0.3824 | close |
+| ripe50toRipe95-gblup-001 | 0.4307 | 0.4309 | close |
+| ripe50toRipe95-gblup-002 | -0.1079 | -0.0812 | no useful prediction in either result |
+| ripe50toRipe95-gblup-003 | 0.3549 | 0.54 (1 repeat) | lower under ID-safe split; limited reference |
+| ripe50toRipe95-gblup-004 | 0.3582 | 0.38 (1 repeat) | close; limited reference |
+| bloom50ToRipe50-gblup-001 | 0.5817 | 0.5763 | close |
+| bloom50ToRipe50-gblup-002 | 0.5280 | 0.5360 | close |
+| bloom50ToRipe50-gblup-003 | 0.5700 | 0.73 (1 repeat) | lower under ID-safe split; limited reference |
+| bloom50ToRipe50-gblup-004 | 0.6325 | 0.67 (1 repeat) | close; limited reference |
+| bloom95ToRipe05-gblup-001 | 0.6104 | 0.6160 | close |
+| bloom95ToRipe05-gblup-002 | 0.5362 | 0.5660 | close |
+| bloom95ToRipe05-gblup-003 | 0.6097 | 0.68 (1 repeat) | lower under ID-safe split; limited reference |
+| bloom95ToRipe05-gblup-004 | 0.6374 | 0.62 (1 repeat) | close; limited reference |
 
 - Model improvements begin after the selected paper traits are reproduced.

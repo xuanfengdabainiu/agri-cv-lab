@@ -1147,3 +1147,232 @@ Conclusion:
 Next Step:
 
 - Next trait group: `ripe05toRipe50`, `ripe50toRipe95`, `bloom50ToRipe50`, `bloom95ToRipe05`.
+
+## 2026-11-29: ripening 5% to 50% interval four-mode reproduction
+
+Goal:
+
+- Reproduce the first of the four interval traits that complete the paper's genomic-prediction scope.
+
+Environment:
+
+- R 4.4.3 in `D:\conda_envs\blueberry-gs`, package `rrBLUP` 4.6.3.
+- CPU only; the four trait jobs were run in parallel on the 16-core machine.
+
+Commands:
+
+```text
+D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
+  papers\005-blueberry-fruit-traits-genomic-prediction\scripts\run_trait_gblup.R `
+  D:\science-data\datasets\blueberry-fruit-traits-genomic-prediction `
+  D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe05toRipe50-<mode>-seed42 `
+  ripe05toRipe50 ripe05toRipe50_2022 ripe05toRipe50 <mode> 10 42
+```
+
+Config Changes:
+
+- None. The trait has only 2021 and 2022 records, so the fixed-effect mode runs on the two available years and is labelled `available years`.
+
+Output Folder or Generated Files:
+
+- Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe05toRipe50-*-seed42`
+- Committed copies: `results/tables/ripe05toRipe50-*.csv` and `results/tables/author-ripe05toRipe50-3year-design-audit.csv`
+- Author references: `results/reference/author-ripe05toRipe50-*.csv`
+- Report: `results/ripe05toRipe50-reproduction.md`
+
+Results:
+
+- 2022 -> 2022: Pearson 0.3984 +/- 0.0301; author 0.4007
+- 2021 -> 2022: Pearson 0.2002 +/- 0.0824; author published 0.3424 and 0.2263
+- Available-years fixed effect: Pearson 0.3976 +/- 0.0258; author 0.5368
+- Available-years average: Pearson 0.3557 +/- 0.0367; author 0.3824
+- All 40 runs completed without missing predictive-ability values.
+- Design audit: 54 test-labelled IDs retain their 2022 target in training.
+
+Problems:
+
+- The author published two different 1000-repeat configurations for two of the four modes, so there was no single reference value for this trait.
+
+Fixes:
+
+- Kept both published configurations, compared the reproduction against both, and showed that the cross-year result matches the configuration with the higher published heritability.
+
+Conclusion:
+
+- The within-year and averaged modes closely reproduce the author references; the fixed-effect mode is lower under the ID-safe split.
+
+Next Step:
+
+- Reproduce the remaining three interval traits.
+
+## 2026-11-29: ripening 50% to 95% interval four-mode reproduction
+
+Goal:
+
+- Reproduce the second interval trait.
+
+Environment:
+
+- R 4.4.3 in `D:\conda_envs\blueberry-gs`, package `rrBLUP` 4.6.3.
+- CPU only; the four trait jobs were run in parallel on the 16-core machine.
+
+Commands:
+
+```text
+D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
+  papers\005-blueberry-fruit-traits-genomic-prediction\scripts\run_trait_gblup.R `
+  D:\science-data\datasets\blueberry-fruit-traits-genomic-prediction `
+  D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe50toRipe95-<mode>-seed42 `
+  ripe50toRipe95 ripe50toRipe95_2022 ripe50toRipe95 <mode> 10 42
+```
+
+Config Changes:
+
+- None. This trait has 2020, 2021, and 2022 records, so all three years are used by the fixed-effect and averaged modes.
+
+Output Folder or Generated Files:
+
+- Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe50toRipe95-*-seed42`
+- Committed copies: `results/tables/ripe50toRipe95-*.csv` and `results/tables/author-ripe50toRipe95-3year-design-audit.csv`
+- Author references: `results/reference/author-ripe50toRipe95-*.csv`
+- Report: `results/ripe50toRipe95-reproduction.md`
+
+Results:
+
+- 2022 -> 2022: Pearson 0.4307 +/- 0.0358; author 0.4309
+- 2021 -> 2022: Pearson -0.1079 +/- 0.0390; author -0.0812
+- Three-year fixed effect: Pearson 0.3549 +/- 0.0412; author one-repeat 0.54
+- Three-year average: Pearson 0.3582 +/- 0.0362; author one-repeat 0.38
+- All 40 runs completed without missing predictive-ability values.
+- Design audit: 155 test-labelled IDs retain their 2022 target in training.
+
+Problems:
+
+- None. The author published one 1000-repeat output per mode, so every mode has a direct reference.
+
+Fixes:
+
+- No fix was needed.
+
+Conclusion:
+
+- The within-year mode matches the author reference to within 0.0002, and cross-year prediction is useless in both the reproduction and the author output.
+
+Next Step:
+
+- Reproduce the remaining two interval traits.
+
+## 2026-11-29: bloom 50% to ripening 50% interval four-mode reproduction
+
+Goal:
+
+- Reproduce the third interval trait.
+
+Environment:
+
+- R 4.4.3 in `D:\conda_envs\blueberry-gs`, package `rrBLUP` 4.6.3.
+- CPU only; the four trait jobs were run in parallel on the 16-core machine.
+
+Commands:
+
+```text
+D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
+  papers\005-blueberry-fruit-traits-genomic-prediction\scripts\run_trait_gblup.R `
+  D:\science-data\datasets\blueberry-fruit-traits-genomic-prediction `
+  D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\bloom50ToRipe50-<mode>-seed42 `
+  bloom50ToRipe50 bloom50ToRipe50_2022 bloom50ToRipe50 <mode> 10 42
+```
+
+Config Changes:
+
+- None. The trait has only 2021 and 2022 records, so the fixed-effect mode runs on the two available years and is labelled `available years`.
+
+Output Folder or Generated Files:
+
+- Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\bloom50ToRipe50-*-seed42`
+- Committed copies: `results/tables/bloom50ToRipe50-*.csv` and `results/tables/author-bloom50ToRipe50-3year-design-audit.csv`
+- Author references: `results/reference/author-bloom50ToRipe50-*.csv`
+- Report: `results/bloom50ToRipe50-reproduction.md`
+
+Results:
+
+- 2022 -> 2022: Pearson 0.5817 +/- 0.0427; author 0.5763
+- 2021 -> 2022: Pearson 0.5280 +/- 0.0526; author 0.5360
+- Available-years fixed effect: Pearson 0.5700 +/- 0.0554; author one-repeat 0.73
+- Available-years average: Pearson 0.6325 +/- 0.0168; author one-repeat 0.67
+- All 40 runs completed without missing predictive-ability values.
+- Design audit: 94 test-labelled IDs retain their 2022 target in training.
+
+Problems:
+
+- This is the narrowest 2022 sample of any selected trait, because both interval endpoints must be measured in the same season.
+
+Fixes:
+
+- Recorded the reduced sample size in the report so the wider repeat spread is not read as a modelling problem.
+
+Conclusion:
+
+- The within-year, cross-year, and averaged modes closely reproduce the author references; the fixed-effect mode is lower under the ID-safe split.
+
+Next Step:
+
+- Reproduce the last interval trait.
+
+## 2026-11-29: bloom 95% to ripening 5% interval four-mode reproduction
+
+Goal:
+
+- Reproduce the last interval trait and complete the genomic-prediction scope of the paper.
+
+Environment:
+
+- R 4.4.3 in `D:\conda_envs\blueberry-gs`, package `rrBLUP` 4.6.3.
+- CPU only; the four trait jobs were run in parallel on the 16-core machine.
+
+Commands:
+
+```text
+D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
+  papers\005-blueberry-fruit-traits-genomic-prediction\scripts\run_trait_gblup.R `
+  D:\science-data\datasets\blueberry-fruit-traits-genomic-prediction `
+  D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\bloom95ToRipe05-<mode>-seed42 `
+  bloom95ToRipe05 bloom95ToRipe05_2022 bloom95ToRipe05 <mode> 10 42
+```
+
+Config Changes:
+
+- None. The trait has only 2021 and 2022 records, so the fixed-effect mode runs on the two available years and is labelled `available years`.
+
+Output Folder or Generated Files:
+
+- Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\bloom95ToRipe05-*-seed42`
+- Committed copies: `results/tables/bloom95ToRipe05-*.csv` and `results/tables/author-bloom95ToRipe05-3year-design-audit.csv`
+- Author references: `results/reference/author-bloom95ToRipe05-*.csv`
+- Report: `results/bloom95ToRipe05-reproduction.md`
+
+Results:
+
+- 2022 -> 2022: Pearson 0.6104 +/- 0.0231; author 0.6160
+- 2021 -> 2022: Pearson 0.5362 +/- 0.0618; author 0.5660
+- Available-years fixed effect: Pearson 0.6097 +/- 0.0226; author one-repeat 0.68
+- Available-years average: Pearson 0.6374 +/- 0.0223; author one-repeat 0.62
+- All 40 runs completed without missing predictive-ability values.
+- Design audit: 78 test-labelled IDs retain their 2022 target in training.
+
+Problems:
+
+- None. The author published one output per mode, so every mode has a direct reference.
+
+Fixes:
+
+- No fix was needed.
+
+Conclusion:
+
+- All three clean modes closely reproduce the author references; the fixed-effect mode is lower under the ID-safe split.
+- The four interval traits complete the selected genomic-prediction scope of the paper.
+
+Next Step:
+
+- Write the final reproduction summary and record the scope decisions for the project.

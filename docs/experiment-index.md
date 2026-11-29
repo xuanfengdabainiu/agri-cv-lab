@@ -7,7 +7,7 @@
 | 002 | Blueberry YOLOv8/YOLOv9 Reproduction | reproduction | BlueberryDCM | vicdxxx/BlueberryDetectionAndCounting | done | YOLOv8l 1920 e50 test mAP50 0.897, counting RMSE 6.93; 2560/3520 and YOLOv9-c blocked by the 8 GB laptop GPU |
 | 003 | CitDet Citrus Detection | reproduction | - | - | planned | local folder scaffold only, not yet in Git |
 | 004 | Blueberry bZIP Genome-Wide Reproduction | reproduction | Draper V1.0 genome; public RNA-seq BioProjects | Feng et al. (2025) methods | done | 102 VcbZIP genes and both stress-response lists reproduced at table level; MEME and PlantCARE stages blocked on Linux tooling |
-| 005 | Blueberry Fruit-Trait Genomic Prediction | reproduction | USDA-ARS PNW blueberry SNP and fruit/ripening phenotypes | Hislop et al. code; rrBLUP | reproducing | Fruit-quality, mass, height, bloom, and ripening groups complete; four interval traits remain |
+| 005 | Blueberry Fruit-Trait Genomic Prediction | reproduction | USDA-ARS PNW blueberry SNP and fruit/ripening phenotypes | Hislop et al. code; rrBLUP | reproducing | All 20 selected traits x 4 modes reproduced; final summary pending |
 
 ## Status Values
 

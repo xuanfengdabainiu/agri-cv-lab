@@ -31,7 +31,8 @@ SNP genotype data + measured fruit or ripening trait
 - Completed trait phases include fruit mass and plant height.
 - Completed bloom phases: bloom 5%, bloom 50%, bloom 95%, and bloom duration.
 - Completed ripening phases: ripening 5%, ripening 50%, ripening 95%, and ripening duration.
-- Next traits: the interval traits `ripe05toRipe50`, `ripe50toRipe95`, `bloom50ToRipe50`, and `bloom95ToRipe05`.
+- Completed interval phases: ripening 5% to 50%, ripening 50% to 95%, bloom 50% to ripening 50%, and bloom 95% to ripening 5%.
+- All selected genomic-prediction traits are now reproduced. GWAS is excluded from this project's scope by decision.
 - Main paper split: training data from 2021, 2022, or combined years; evaluation against 2022 observations.
 - Main metric: predictive ability, calculated as the correlation between observed and predicted values.
 - Paper reference range for Brix predictive ability: approximately 0.46 to 0.64, depending on the training set.
@@ -52,6 +53,10 @@ SNP genotype data + measured fruit or ripening trait
 - Ripening-5% phase: 2022-only 0.7312, cross-year 0.6928, ID-safe fixed effect 0.7306, and available-years average 0.7742.
 - Ripening-95% phase: 2022-only 0.6498, cross-year 0.3331, ID-safe fixed effect 0.6211, and three-year average 0.6477.
 - Ripening-duration phase: 2022-only 0.4343, cross-year 0.1902, ID-safe fixed effect 0.4336, and available-years average 0.4504.
+- Ripening 5% to 50% interval phase: 2022-only 0.3984, cross-year 0.2002, ID-safe fixed effect 0.3976, and available-years average 0.3557.
+- Ripening 50% to 95% interval phase: 2022-only 0.4307, cross-year -0.1079, ID-safe fixed effect 0.3549, and three-year average 0.3582.
+- Bloom 50% to ripening 50% interval phase: 2022-only 0.5817, cross-year 0.5280, ID-safe fixed effect 0.5700, and available-years average 0.6325.
+- Bloom 95% to ripening 5% interval phase: 2022-only 0.6104, cross-year 0.5362, ID-safe fixed effect 0.6097, and available-years average 0.6374.
 
 ## 5. Limitations
 
@@ -71,6 +76,9 @@ SNP genotype data + measured fruit or ripening trait
 - The bloom-95% and bloom-duration audits find 251 and 107 test-labelled IDs retaining their 2022 target, respectively.
 - The ripening-5%, ripening-95%, and ripening-duration audits find 118, 237, and 62 test-labelled IDs retaining their 2022 target, respectively.
 - The ripening-95% and ripening-duration cross-year results are close to useless in both the reproduction and the author reference, and the ripening-duration cross-year mode matches only 368 plants.
+- The four interval-trait audits find 54, 155, 94, and 78 test-labelled IDs retaining their 2022 target for ripening 5% to 50%, ripening 50% to 95%, bloom 50% to ripening 50%, and bloom 95% to ripening 5% respectively.
+- The ripening 50% to 95% interval has no useful cross-year prediction in either the reproduction or the author reference, and both results are negative.
+- The author published two different 1000-repeat configurations for two ripening 5% to 50% modes, so a single reference value does not describe that trait completely.
 - Results mainly apply to the studied breeding population.
 
 ## 6. What I Can Change
@@ -78,4 +86,4 @@ SNP genotype data + measured fruit or ripening trait
 - Generalize the clean Brix scripts into a reusable per-trait prediction pipeline.
 - Fix the random seed and record every split.
 - Compare GBLUP with a simple machine-learning baseline later.
-- Reproduce the remaining bloom-to-ripening interval traits with the same saved-split discipline.
+- Compare GBLUP with simple machine-learning baselines under the saved splits, which are now committed for every trait and mode.

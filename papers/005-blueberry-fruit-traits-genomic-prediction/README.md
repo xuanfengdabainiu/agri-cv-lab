@@ -4,7 +4,7 @@
 
 Reproduce the paper's genomic-prediction experiments for blueberry fruit quality and ripening traits using SNP genotype data.
 
-The completed phases cover the core fruit-quality group, fruit mass, plant height, the selected bloom-timing traits, and the full ripening-timing group. The next phase covers the interval traits between bloom and ripening.
+The completed phases cover the core fruit-quality group, fruit mass, plant height, the selected bloom-timing traits, the ripening-timing group, and the four derived phenology intervals. Every selected genomic-prediction trait in the paper is now reproduced; the final reproduction summary is the remaining step.
 
 ## Paper
 
@@ -18,7 +18,7 @@ The completed phases cover the core fruit-quality group, fruit mass, plant heigh
 
 `reproducing`
 
-The core fruit-quality group, fruit mass, plant height, the selected bloom group, and the full ripening-timing group are complete. The four interval traits between bloom and ripening remain, and GWAS is still outside the current prediction-first scope.
+All 20 selected traits are complete across the four prediction modes. GWAS is excluded from this project's scope by decision.
 
 ## Progress
 
@@ -38,8 +38,9 @@ The core fruit-quality group, fruit mass, plant height, the selected bloom group
 14. Ripening 95% is complete with four prediction setups.
 15. Ripening duration is complete with four prediction setups.
 16. The author's three-year fixed-effect split has been audited for every selected trait.
-17. Next trait group: `ripe05toRipe50`, `ripe50toRipe95`, `bloom50ToRipe50`, `bloom95ToRipe05`.
-18. GWAS remains outside the current prediction-first scope.
+17. The four interval traits are complete with four prediction setups each.
+18. GWAS is excluded from this project's scope by decision.
+19. Next step: the final reproduction summary.
 
 ## Quick Start
 
@@ -69,9 +70,9 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 - ID-safe three-year predictive ability: **0.4201**, below the paper's approximately **0.59**; the author split audit found direct 2022-target leakage.
 - Three-year averaged predictive ability: **0.4558**, closely matching the author's 1000-repeat **0.4555** and paper's rounded **0.46**.
 
-## Next Trait Phase
+## Next Step
 
-Continue with the interval traits: `ripe05toRipe50`, `ripe50toRipe95`, `bloom50ToRipe50`, and `bloom95ToRipe05`. Each uses the same four modes, 10 repeats, and seed 42.
+Write the final reproduction summary: the full 20-trait by 4-mode comparison table, the conclusion about the author's three-year split leakage, and the explicit scope statement for the project.
 
 ## Acidity Results
 
@@ -176,6 +177,38 @@ Continue with the interval traits: `ripe05toRipe50`, `ripe50toRipe95`, `bloom50T
 - 2021 -> 2022 Pearson: **0.1902** vs author **0.2662**
 - ID-safe fixed-effect Pearson: **0.4336** vs author one-repeat **0.59**
 - Available-years average Pearson: **0.4504** vs author one-repeat **0.46**
+
+## Ripening 5% to 50% Interval Results
+
+- Phase report: [`results/ripe05toRipe50-reproduction.md`](results/ripe05toRipe50-reproduction.md)
+- 2022 -> 2022 Pearson: **0.3984** vs author **0.4007**
+- 2021 -> 2022 Pearson: **0.2002** vs author **0.3424 / 0.2263** (two published configurations)
+- ID-safe fixed-effect Pearson: **0.3976** vs author **0.5368**
+- Available-years average Pearson: **0.3557** vs author **0.3824**
+
+## Ripening 50% to 95% Interval Results
+
+- Phase report: [`results/ripe50toRipe95-reproduction.md`](results/ripe50toRipe95-reproduction.md)
+- 2022 -> 2022 Pearson: **0.4307** vs author **0.4309**
+- 2021 -> 2022 Pearson: **-0.1079** vs author **-0.0812**
+- ID-safe fixed-effect Pearson: **0.3549** vs author one-repeat **0.54**
+- Three-year average Pearson: **0.3582** vs author one-repeat **0.38**
+
+## Bloom 50% to Ripening 50% Interval Results
+
+- Phase report: [`results/bloom50ToRipe50-reproduction.md`](results/bloom50ToRipe50-reproduction.md)
+- 2022 -> 2022 Pearson: **0.5817** vs author **0.5763**
+- 2021 -> 2022 Pearson: **0.5280** vs author **0.5360**
+- ID-safe fixed-effect Pearson: **0.5700** vs author one-repeat **0.73**
+- Available-years average Pearson: **0.6325** vs author one-repeat **0.67**
+
+## Bloom 95% to Ripening 5% Interval Results
+
+- Phase report: [`results/bloom95ToRipe05-reproduction.md`](results/bloom95ToRipe05-reproduction.md)
+- 2022 -> 2022 Pearson: **0.6104** vs author **0.6160**
+- 2021 -> 2022 Pearson: **0.5362** vs author **0.5660**
+- ID-safe fixed-effect Pearson: **0.6097** vs author one-repeat **0.68**
+- Available-years average Pearson: **0.6374** vs author one-repeat **0.62**
 
 ## Repository Rules
 
