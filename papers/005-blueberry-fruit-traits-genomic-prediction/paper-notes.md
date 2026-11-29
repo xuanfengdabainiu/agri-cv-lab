@@ -30,7 +30,8 @@ SNP genotype data + measured fruit or ripening trait
 - Completed trait phases: Brix, titratable acidity, pH, and Brix-to-acidity ratio.
 - Completed trait phases include fruit mass and plant height.
 - Completed bloom phases: bloom 5%, bloom 50%, bloom 95%, and bloom duration.
-- Next trait phase: ripening timing.
+- Completed ripening phase: ripening 50% timing.
+- Next traits: ripening 5%, ripening 95%, and ripening duration.
 - Main paper split: training data from 2021, 2022, or combined years; evaluation against 2022 observations.
 - Main metric: predictive ability, calculated as the correlation between observed and predicted values.
 - Paper reference range for Brix predictive ability: approximately 0.46 to 0.64, depending on the training set.
@@ -47,6 +48,7 @@ SNP genotype data + measured fruit or ripening trait
 - Bloom-5% phase: 2022-only 0.4963, cross-year 0.3178, ID-safe fixed effect 0.4862, and available-years average 0.4821.
 - Bloom-95% phase: 2022-only 0.4474, cross-year 0.2800, ID-safe fixed effect 0.4267, and available-years average 0.5286.
 - Bloom-duration phase: 2022-only 0.3981, cross-year -0.0765, ID-safe fixed effect 0.3492, and available-years average 0.2609.
+- Ripening-50% phase: 2022-only 0.7415, cross-year 0.6499, ID-safe fixed effect 0.7405, and three-year average 0.7333.
 
 ## 5. Limitations
 
@@ -71,4 +73,4 @@ SNP genotype data + measured fruit or ripening trait
 - Generalize the clean Brix scripts into a reusable per-trait prediction pipeline.
 - Fix the random seed and record every split.
 - Compare GBLUP with a simple machine-learning baseline later.
-- Reproduce ripening timing with the same saved-split discipline.
+- Reproduce the remaining ripening timing traits with the same saved-split discipline.

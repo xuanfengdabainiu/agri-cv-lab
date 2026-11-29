@@ -16,9 +16,9 @@ The completed phases cover the core fruit-quality group, fruit mass, plant heigh
 
 ## Status
 
-`paused`
+`reproducing`
 
-The Brix, titratable-acidity, pH, ratio, fruit-mass, height, bloom-5%, bloom-50%, bloom-95%, and bloom-duration phases are complete with saved outputs and split audits. Work is paused before ripening timing.
+The bloom group is complete. Ripening 50% is complete; ripening 5%, 95%, and duration remain.
 
 ## Progress
 
@@ -34,7 +34,8 @@ The Brix, titratable-acidity, pH, ratio, fruit-mass, height, bloom-5%, bloom-50%
 10. Bloom 5% timing is complete with four prediction setups.
 11. Bloom 95% timing and bloom duration are complete.
 12. Next trait group: ripening timing.
-13. GWAS remains outside the current prediction-first scope.
+13. Ripening 50% is complete with four prediction setups.
+14. GWAS remains outside the current prediction-first scope.
 
 ## Quick Start
 
@@ -66,7 +67,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Next Trait Phase
 
-The next reproduction phase is ripening timing. Work is paused after this bloom-stage commit.
+The next reproduction phase continues with ripening 5%, ripening 95%, and ripening duration.
 
 ## Acidity Results
 
@@ -139,6 +140,14 @@ The next reproduction phase is ripening timing. Work is paused after this bloom-
 - 2021 -> 2022 Pearson: **-0.0765** vs author **-0.0230**
 - ID-safe fixed-effect Pearson: **0.3492** vs author one-repeat **0.57**
 - Available-years average Pearson: **0.2609** vs author one-repeat **0.29**
+
+## Ripening 50% Results
+
+- Phase report: [`results/ripe50-reproduction.md`](results/ripe50-reproduction.md)
+- 2022 -> 2022 Pearson: **0.7415** vs author **0.7379**
+- 2021 -> 2022 Pearson: **0.6499** vs author **0.6516**
+- ID-safe fixed-effect Pearson: **0.7405** vs author **0.7949**
+- Three-year average Pearson: **0.7333** vs author **0.7365**
 
 ## Repository Rules
 

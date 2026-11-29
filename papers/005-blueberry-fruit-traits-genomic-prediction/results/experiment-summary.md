@@ -2,7 +2,7 @@
 
 ## Reproduction Status
 
-Status: `done` for the core fruit-quality group, fruit mass, plant height, and all selected bloom-timing traits. Project status is `paused` before ripening timing.
+Status: bloom timing is complete; ripening timing is active. Ripening 50% is complete.
 
 Three of four Brix experiments closely reproduce the paper. The corrected three-year fixed-effect experiment reproduces heritability but not predictive ability; an audit of the author's public split shows direct 2022-target leakage for 196 test-labelled plant IDs.
 
@@ -117,4 +117,13 @@ Bloom duration has weak cross-year predictability. The fixed-effect author refer
 - The core fruit-quality group is complete.
 - The selected bloom-timing group is complete.
 - Ripening timing is the remaining paper-trait group.
+
+Ripening 50% reproduces three references closely; the fixed-effect result is lower under the ID-safe split.
+
+| Run | Reproduced Pearson | Author Reference | Status |
+|---|---:|---:|---|
+| ripe50-gblup-001 | 0.7415 | 0.7379 | close |
+| ripe50-gblup-002 | 0.6499 | 0.6516 | close |
+| ripe50-gblup-003 | 0.7405 | 0.7949 | lower under ID-safe split |
+| ripe50-gblup-004 | 0.7333 | 0.7365 | close |
 - Model improvements begin after the selected paper traits are reproduced.

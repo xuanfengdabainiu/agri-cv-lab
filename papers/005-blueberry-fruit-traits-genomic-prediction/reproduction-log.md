@@ -922,3 +922,23 @@ Next Step:
 
 - Pause here as requested.
 - Resume later with ripening 5%, 50%, 95%, and duration.
+
+## 2026-11-29: ripening-50% timing four-mode reproduction
+
+Goal:
+
+- Resume the project and reproduce the central ripening-date trait.
+
+Results:
+
+- 2022 -> 2022: Pearson 0.7415 +/- 0.0202; author 0.7379
+- 2021 -> 2022: Pearson 0.6499 +/- 0.0318; author 0.6516
+- Three-year fixed effect: Pearson 0.7405 +/- 0.0164; author 0.7949
+- Three-year average: Pearson 0.7333 +/- 0.0242; author 0.7365
+- All 40 runs completed without missing predictive-ability values.
+- Split audit: 284 test-labelled IDs retain their 2022 target in training.
+- Stable summary: `results/ripe50-reproduction.md`
+
+Next Step:
+
+- Reproduce ripening 5%, ripening 95%, and ripening duration.
