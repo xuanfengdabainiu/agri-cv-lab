@@ -29,8 +29,8 @@ SNP genotype data + measured fruit or ripening trait
 - Completed trait phase: Brix.
 - Completed trait phases: Brix, titratable acidity, pH, and Brix-to-acidity ratio.
 - Completed trait phases include fruit mass and plant height.
-- Completed bloom phases: bloom 5% and bloom 50% timing.
-- Next trait phase: bloom 95% and bloom duration.
+- Completed bloom phases: bloom 5%, bloom 50%, bloom 95%, and bloom duration.
+- Next trait phase: ripening timing.
 - Main paper split: training data from 2021, 2022, or combined years; evaluation against 2022 observations.
 - Main metric: predictive ability, calculated as the correlation between observed and predicted values.
 - Paper reference range for Brix predictive ability: approximately 0.46 to 0.64, depending on the training set.
@@ -45,6 +45,8 @@ SNP genotype data + measured fruit or ripening trait
 - Height phase: 2022-only 0.5897, cross-year 0.4780, ID-safe fixed effect 0.6294, and available-years average 0.5906.
 - Bloom-50% phase: 2022-only 0.5720, cross-year 0.5351, ID-safe fixed effect 0.5730, and available-years average 0.4981.
 - Bloom-5% phase: 2022-only 0.4963, cross-year 0.3178, ID-safe fixed effect 0.4862, and available-years average 0.4821.
+- Bloom-95% phase: 2022-only 0.4474, cross-year 0.2800, ID-safe fixed effect 0.4267, and available-years average 0.5286.
+- Bloom-duration phase: 2022-only 0.3981, cross-year -0.0765, ID-safe fixed effect 0.3492, and available-years average 0.2609.
 
 ## 5. Limitations
 
@@ -61,6 +63,7 @@ SNP genotype data + measured fruit or ripening trait
 - The height design audit finds the same issue: 307 test-labelled plant IDs retain their 2022 height target in training.
 - The bloom-50% design audit finds the same issue: 133 test-labelled plant IDs retain their 2022 target in training.
 - The bloom-5% design audit finds the same issue: 112 test-labelled plant IDs retain their 2022 target in training.
+- The bloom-95% and bloom-duration audits find 251 and 107 test-labelled IDs retaining their 2022 target, respectively.
 - Results mainly apply to the studied breeding population.
 
 ## 6. What I Can Change
@@ -68,4 +71,4 @@ SNP genotype data + measured fruit or ripening trait
 - Generalize the clean Brix scripts into a reusable per-trait prediction pipeline.
 - Fix the random seed and record every split.
 - Compare GBLUP with a simple machine-learning baseline later.
-- Reproduce bloom 95% and bloom duration with the same saved-split discipline.
+- Reproduce ripening timing with the same saved-split discipline.

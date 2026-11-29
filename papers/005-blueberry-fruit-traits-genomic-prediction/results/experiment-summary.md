@@ -1,8 +1,8 @@
 # Experiment Summary
 
-## Brix Phase Status
+## Reproduction Status
 
-Status: `done` for the core fruit-quality group, fruit mass, plant height, and bloom-50% timing. Project status remains `reproducing` for the remaining bloom and ripening traits.
+Status: `done` for the core fruit-quality group, fruit mass, plant height, and all selected bloom-timing traits. Project status is `paused` before ripening timing.
 
 Three of four Brix experiments closely reproduce the paper. The corrected three-year fixed-effect experiment reproduces heritability but not predictive ability; an audit of the author's public split shows direct 2022-target leakage for 196 test-labelled plant IDs.
 
@@ -76,6 +76,24 @@ Bloom-5% timing reproduces the within-year and averaged references closely; cros
 | bloom5-gblup-003 | available years -> 2022, year fixed | 0.4862 | 0.6674 | -0.1812 | not reproduced under ID-safe split |
 | bloom5-gblup-004 | available-years mean -> mean | 0.4821 | 0.4734 | +0.0087 | close |
 
+Bloom-95% reproduces all available references closely.
+
+| Run | Training -> Evaluation | Reproduced Pearson | Author Reference | Difference | Status |
+|---|---|---:|---:|---:|---|
+| bloom95-gblup-001 | 2022 -> 2022 | 0.4474 | 0.4572 | -0.0098 | close |
+| bloom95-gblup-002 | 2021 -> 2022 | 0.2800 | 0.2730 | +0.0070 | close |
+| bloom95-gblup-003 | available years -> 2022, year fixed | 0.4267 | 0.43 (1 repeat) | -0.0033 | close; limited reference |
+| bloom95-gblup-004 | available-years mean -> mean | 0.5286 | 0.5194 | +0.0092 | close |
+
+Bloom duration has weak cross-year predictability. The fixed-effect author reference is limited to one repeat.
+
+| Run | Training -> Evaluation | Reproduced Pearson | Author Reference | Difference | Status |
+|---|---|---:|---:|---:|---|
+| bloom-duration-gblup-001 | 2022 -> 2022 | 0.3981 | 0.4076 | -0.0095 | close |
+| bloom-duration-gblup-002 | 2021 -> 2022 | -0.0765 | -0.0230 | -0.0535 | no useful prediction in either result |
+| bloom-duration-gblup-003 | available years -> 2022, year fixed | 0.3492 | 0.57 (1 repeat) | -0.2208 | lower under ID-safe split |
+| bloom-duration-gblup-004 | available-years mean -> mean | 0.2609 | 0.29 (1 repeat) | -0.0291 | close; limited reference |
+
 ## Interpretation
 
 - The downloaded phenotype and SNP tables support stable GBLUP analysis.
@@ -91,10 +109,12 @@ Bloom-5% timing reproduces the within-year and averaged references closely; cros
 - Plant height provides a sixth confirmation of the fixed-effect split problem.
 - Bloom-50% provides a seventh confirmation that author test labels can retain 2022 targets, even though its corrected metric remains close.
 - Bloom-5% provides an eighth confirmation of the same split problem.
+- Bloom-95% and bloom duration extend the split audit to all selected bloom traits.
 
 ## Next Scope
 
 - The Brix prediction configurations are complete.
 - The core fruit-quality group is complete.
-- Bloom 95% and bloom duration remain, followed by ripening timing.
+- The selected bloom-timing group is complete.
+- Ripening timing is the remaining paper-trait group.
 - Model improvements begin after the selected paper traits are reproduced.

@@ -111,3 +111,7 @@ The four height modes were completed on 2026-11-28 with trait arguments `height 
 The four bloom-50% modes were completed on 2026-11-28 with trait arguments `bloom50per bloom50per_2022 bloom50`. See `results/bloom50-reproduction.md`.
 
 The four bloom-5% modes were completed on 2026-11-28 with trait arguments `bloom5per bloom5per_2022 bloom5`. See `results/bloom5-reproduction.md`.
+
+The four bloom-95% modes were completed on 2026-11-28 with trait arguments `bloom95per bloom95per_2022 bloom95`. See `results/bloom95-reproduction.md`.
+
+The four bloom-duration modes completed across 2026-11-28 and 2026-11-29 with trait arguments `bloom05toBloom95 bloom05toBloom95_2022 bloom-duration`. See `results/bloom-duration-reproduction.md`.

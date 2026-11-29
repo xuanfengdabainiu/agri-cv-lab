@@ -4,7 +4,7 @@
 
 Reproduce the paper's genomic-prediction experiments for blueberry fruit quality and ripening traits using SNP genotype data.
 
-The completed phases cover the core fruit-quality group, fruit mass, plant height, bloom 5%, and bloom 50%. The next phase continues with bloom 95% and bloom duration.
+The completed phases cover the core fruit-quality group, fruit mass, plant height, and the selected bloom-timing traits. The next phase moves to ripening timing.
 
 ## Paper
 
@@ -16,9 +16,9 @@ The completed phases cover the core fruit-quality group, fruit mass, plant heigh
 
 ## Status
 
-`reproducing`
+`paused`
 
-The Brix, titratable-acidity, pH, ratio, fruit-mass, height, bloom-5%, and bloom-50% phases are complete with saved outputs and split audits. The broader project remains active.
+The Brix, titratable-acidity, pH, ratio, fruit-mass, height, bloom-5%, bloom-50%, bloom-95%, and bloom-duration phases are complete with saved outputs and split audits. Work is paused before ripening timing.
 
 ## Progress
 
@@ -32,8 +32,9 @@ The Brix, titratable-acidity, pH, ratio, fruit-mass, height, bloom-5%, and bloom
 8. Plant height is complete with four prediction setups.
 9. Bloom 50% timing is complete with four prediction setups.
 10. Bloom 5% timing is complete with four prediction setups.
-11. Next traits: bloom 95%, bloom duration, and ripening timing.
-12. GWAS remains outside the current prediction-first scope.
+11. Bloom 95% timing and bloom duration are complete.
+12. Next trait group: ripening timing.
+13. GWAS remains outside the current prediction-first scope.
 
 ## Quick Start
 
@@ -65,7 +66,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Next Trait Phase
 
-The next reproduction phase will continue with bloom 95% and bloom duration.
+The next reproduction phase is ripening timing. Work is paused after this bloom-stage commit.
 
 ## Acidity Results
 
@@ -122,6 +123,22 @@ The next reproduction phase will continue with bloom 95% and bloom duration.
 - 2021 -> 2022 Pearson: **0.3178** vs author **0.3708**
 - ID-safe fixed-effect Pearson: **0.4862** vs author **0.6674**
 - Available-years average Pearson: **0.4821** vs author **0.4734**
+
+## Bloom 95% Results
+
+- Phase report: [`results/bloom95-reproduction.md`](results/bloom95-reproduction.md)
+- 2022 -> 2022 Pearson: **0.4474** vs author **0.4572**
+- 2021 -> 2022 Pearson: **0.2800** vs author **0.2730**
+- ID-safe fixed-effect Pearson: **0.4267** vs author one-repeat **0.43**
+- Available-years average Pearson: **0.5286** vs author **0.5194**
+
+## Bloom Duration Results
+
+- Phase report: [`results/bloom-duration-reproduction.md`](results/bloom-duration-reproduction.md)
+- 2022 -> 2022 Pearson: **0.3981** vs author **0.4076**
+- 2021 -> 2022 Pearson: **-0.0765** vs author **-0.0230**
+- ID-safe fixed-effect Pearson: **0.3492** vs author one-repeat **0.57**
+- Available-years average Pearson: **0.2609** vs author one-repeat **0.29**
 
 ## Repository Rules
 

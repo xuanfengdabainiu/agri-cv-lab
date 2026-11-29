@@ -38,5 +38,13 @@ This is a genomic-prediction project, so object-detection fields such as mAP and
 | bloom5-gblup-002 | 2026-11-28 | GBLUP | 2021 -> 2022 | 859 | 1,822 | 10 | 42 | 0.3178 | 0.0765 | 0.1747 | 36.6741 | 0.3708 | ID-matched; not close |
 | bloom5-gblup-003 | 2026-11-28 | GBLUP + year fixed effect | available years -> 2022 | 2,715 | 1,822 | 10 | 42 | 0.4862 | 0.0428 | 0.4902 | 32.5530 | 0.6674 | Author split leakage confirmed |
 | bloom5-gblup-004 | 2026-11-28 | GBLUP | available-years mean -> mean | 2,715 | 1,822 | 10 | 42 | 0.4821 | 0.0334 | 0.4810 | 21.3304 | 0.4734 | Close reproduction |
+| bloom95-gblup-001 | 2026-11-28 | GBLUP | 2022 -> 2022 | 3,695 | 1,822 | 10 | 42 | 0.4474 | 0.0442 | 0.3567 | 27.2822 | 0.4572 | Close reproduction |
+| bloom95-gblup-002 | 2026-11-28 | GBLUP | 2021 -> 2022 | 3,093 | 1,822 | 10 | 42 | 0.2800 | 0.0580 | 0.2267 | 76.2001 | 0.2730 | ID-matched; close reproduction |
+| bloom95-gblup-003 | 2026-11-28 | GBLUP + year fixed effect | available years -> 2022 | 3,826 | 1,822 | 10 | 42 | 0.4267 | 0.0382 | 0.3461 | 41.7785 | 0.43 (1 repeat) | Author split leakage present; metric close |
+| bloom95-gblup-004 | 2026-11-28 | GBLUP | available-years mean -> mean | 3,826 | 1,822 | 10 | 42 | 0.5286 | 0.0185 | 0.4711 | 21.1475 | 0.5194 | Close reproduction |
+| bloom-duration-gblup-001 | 2026-11-29 | GBLUP | 2022 -> 2022 | 2,036 | 1,822 | 10 | 42 | 0.3981 | 0.0268 | 0.3934 | 33.2499 | 0.4076 | Close reproduction |
+| bloom-duration-gblup-002 | 2026-11-29 | GBLUP | 2021 -> 2022 | 780 | 1,822 | 10 | 42 | -0.0765 | 0.0581 | -0.1095 | 122.7261 | -0.0230 | Both indicate no useful cross-year prediction |
+| bloom-duration-gblup-003 | 2026-11-29 | GBLUP + year fixed effect | available years -> 2022 | 2,584 | 1,822 | 10 | 42 | 0.3492 | 0.0413 | 0.3383 | 49.8689 | 0.57 (1 repeat) | Author split leakage confirmed; limited reference |
+| bloom-duration-gblup-004 | 2026-11-29 | GBLUP | available-years mean -> mean | 2,584 | 1,822 | 10 | 42 | 0.2609 | 0.0307 | 0.2773 | 37.6287 | 0.29 (1 repeat) | Close to limited author reference |
 
 Detailed repeat-level metrics and predictions are committed under [`tables/`](tables/).

@@ -887,3 +887,38 @@ Next Step:
 
 - Reproduce bloom 95% and bloom duration.
 - Then continue to ripening timing.
+
+## 2026-11-29: bloom-95% and bloom-duration completion
+
+Goal:
+
+- Complete the selected bloom-timing group and pause before ripening traits.
+
+Bloom 95% Results:
+
+- 2022 -> 2022: Pearson 0.4474 +/- 0.0442; author 0.4572
+- 2021 -> 2022: Pearson 0.2800 +/- 0.0580; author 0.2730
+- Available-years fixed effect: Pearson 0.4267 +/- 0.0382; author one-repeat 0.43
+- Available-years average: Pearson 0.5286 +/- 0.0185; author 0.5194
+- Design audit: 251 test-labelled IDs retain their 2022 target in training.
+- Stable summary: `results/bloom95-reproduction.md`
+
+Bloom Duration Results:
+
+- 2022 -> 2022: Pearson 0.3981 +/- 0.0268; author 0.4076
+- 2021 -> 2022: Pearson -0.0765 +/- 0.0581; author -0.0230
+- Available-years fixed effect: Pearson 0.3492 +/- 0.0413; author one-repeat 0.57
+- Available-years average: Pearson 0.2609 +/- 0.0307; author one-repeat 0.29
+- Design audit: 107 test-labelled IDs retain their 2022 target in training.
+- Stable summary: `results/bloom-duration-reproduction.md`
+
+Conclusion:
+
+- The selected bloom-timing group is complete: bloom 5%, 50%, 95%, and duration.
+- Bloom-duration cross-year prediction has no useful predictive signal.
+- Limited one-repeat author references are labelled explicitly.
+
+Next Step:
+
+- Pause here as requested.
+- Resume later with ripening 5%, 50%, 95%, and duration.
