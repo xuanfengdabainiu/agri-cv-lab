@@ -25,7 +25,7 @@ D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
   10 42
 ```
 
-This baseline was completed on 2026-11-23. See `results/brix-gblup-seed42.md`.
+This baseline was completed on 2026-11-23. See `results/reports/brix-baseline.md`.
 
 ## 2021-to-2022 Brix prediction
 
@@ -40,7 +40,7 @@ D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
   10 42
 ```
 
-This experiment was completed on 2026-11-23. See `results/brix-2021-to-2022-seed42.md`.
+This experiment was completed on 2026-11-23. See `results/reports/brix-cross-year.md`.
 
 ## Three-year Brix model with year fixed effect
 
@@ -55,7 +55,7 @@ D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
   10 42
 ```
 
-This experiment was completed on 2026-11-26. See `results/brix-3year-fixed-seed42.md`.
+This experiment was completed on 2026-11-26. See `results/reports/brix-three-year-fixed.md`.
 
 ## Audit the author three-year design
 
@@ -63,8 +63,8 @@ This experiment was completed on 2026-11-26. See `results/brix-3year-fixed-seed4
 $env:LC_ALL = "C"
 D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
   papers\005-blueberry-fruit-traits-genomic-prediction\scripts\audit_author_3year_design.R `
-  papers\005-blueberry-fruit-traits-genomic-prediction\results\reference\author-3year-design-perm1.csv `
-  papers\005-blueberry-fruit-traits-genomic-prediction\results\tables\author-3year-design-audit.csv
+  papers\005-blueberry-fruit-traits-genomic-prediction\results\reference\brix\3year-design-perm1.csv `
+  papers\005-blueberry-fruit-traits-genomic-prediction\results\audits\brix-3year-design-audit.csv
 ```
 
 This audit was completed on 2026-11-26.
@@ -82,7 +82,7 @@ D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
   10 42
 ```
 
-This experiment was completed on 2026-11-26. See `results/brix-3year-average-seed42.md`.
+This experiment was completed on 2026-11-26. See `results/reports/brix-three-year-average.md`.
 
 ## Reusable fruit-trait GBLUP runner
 
@@ -98,36 +98,36 @@ D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
 
 Example trait arguments for acidity: `Acidity Acidity_2022 acidity`.
 
-The four acidity modes were completed on 2026-11-27. See `results/acidity-reproduction.md`.
+The four acidity modes were completed on 2026-11-27. See `results/reports/acidity.md`.
 
-The four pH modes were completed on 2026-11-27 with trait arguments `pH pH_2022 ph`. See `results/ph-reproduction.md`.
+The four pH modes were completed on 2026-11-27 with trait arguments `pH pH_2022 ph`. See `results/reports/ph.md`.
 
-The four ratio modes were completed on 2026-11-27 with trait arguments `Ratio Ratio_2022 ratio`. See `results/ratio-reproduction.md`.
+The four ratio modes were completed on 2026-11-27 with trait arguments `Ratio Ratio_2022 ratio`. See `results/reports/ratio.md`.
 
-The four fruit-mass modes were completed on 2026-11-27 with trait arguments `FruitMass FruitMass_2022 fruit-mass`. See `results/fruit-mass-reproduction.md`.
+The four fruit-mass modes were completed on 2026-11-27 with trait arguments `FruitMass FruitMass_2022 fruit-mass`. See `results/reports/fruit-mass.md`.
 
-The four height modes were completed on 2026-11-28 with trait arguments `height height_2022 height`. See `results/height-reproduction.md`.
+The four height modes were completed on 2026-11-28 with trait arguments `height height_2022 height`. See `results/reports/height.md`.
 
-The four bloom-50% modes were completed on 2026-11-28 with trait arguments `bloom50per bloom50per_2022 bloom50`. See `results/bloom50-reproduction.md`.
+The four bloom-50% modes were completed on 2026-11-28 with trait arguments `bloom50per bloom50per_2022 bloom50`. See `results/reports/bloom50.md`.
 
-The four bloom-5% modes were completed on 2026-11-28 with trait arguments `bloom5per bloom5per_2022 bloom5`. See `results/bloom5-reproduction.md`.
+The four bloom-5% modes were completed on 2026-11-28 with trait arguments `bloom5per bloom5per_2022 bloom5`. See `results/reports/bloom5.md`.
 
-The four bloom-95% modes were completed on 2026-11-28 with trait arguments `bloom95per bloom95per_2022 bloom95`. See `results/bloom95-reproduction.md`.
+The four bloom-95% modes were completed on 2026-11-28 with trait arguments `bloom95per bloom95per_2022 bloom95`. See `results/reports/bloom95.md`.
 
-The four bloom-duration modes completed across 2026-11-28 and 2026-11-29 with trait arguments `bloom05toBloom95 bloom05toBloom95_2022 bloom-duration`. See `results/bloom-duration-reproduction.md`.
+The four bloom-duration modes completed across 2026-11-28 and 2026-11-29 with trait arguments `bloom05toBloom95 bloom05toBloom95_2022 bloom-duration`. See `results/reports/bloom-duration.md`.
 
-The four ripening-50% modes were completed on 2026-11-29 with trait arguments `ripe50per ripe50per_2022 ripe50`. See `results/ripe50-reproduction.md`.
+The four ripening-50% modes were completed on 2026-11-29 with trait arguments `ripe50per ripe50per_2022 ripe50`. See `results/reports/ripe50.md`.
 
-The four ripening-5% modes were completed on 2026-11-29 with trait arguments `ripe5per ripe5per_2022 ripe5`. See `results/ripe5-reproduction.md`.
+The four ripening-5% modes were completed on 2026-11-29 with trait arguments `ripe5per ripe5per_2022 ripe5`. See `results/reports/ripe5.md`.
 
-The four ripening-95% modes were completed on 2026-11-29 with trait arguments `ripe95per ripe95per_2022 ripe95`. See `results/ripe95-reproduction.md`.
+The four ripening-95% modes were completed on 2026-11-29 with trait arguments `ripe95per ripe95per_2022 ripe95`. See `results/reports/ripe95.md`.
 
-The four ripening-duration modes were completed on 2026-11-29 with trait arguments `ripe05toRipe95 ripe05toRipe95_2022 ripe-duration`. See `results/ripe-duration-reproduction.md`.
+The four ripening-duration modes were completed on 2026-11-29 with trait arguments `ripe05toRipe95 ripe05toRipe95_2022 ripe-duration`. See `results/reports/ripe-duration.md`.
 
-The four ripening 5% -> 50% interval modes were completed on 2026-11-29 with trait arguments `ripe05toRipe50 ripe05toRipe50_2022 ripe05toRipe50`. See `results/ripe05toRipe50-reproduction.md`.
+The four ripening 5% -> 50% interval modes were completed on 2026-11-29 with trait arguments `ripe05toRipe50 ripe05toRipe50_2022 ripe05toRipe50`. See `results/reports/ripe05toRipe50.md`.
 
-The four ripening 50% -> 95% interval modes were completed on 2026-11-29 with trait arguments `ripe50toRipe95 ripe50toRipe95_2022 ripe50toRipe95`. See `results/ripe50toRipe95-reproduction.md`.
+The four ripening 50% -> 95% interval modes were completed on 2026-11-29 with trait arguments `ripe50toRipe95 ripe50toRipe95_2022 ripe50toRipe95`. See `results/reports/ripe50toRipe95.md`.
 
-The four bloom 50% -> ripening 50% interval modes were completed on 2026-11-29 with trait arguments `bloom50ToRipe50 bloom50ToRipe50_2022 bloom50ToRipe50`. See `results/bloom50ToRipe50-reproduction.md`.
+The four bloom 50% -> ripening 50% interval modes were completed on 2026-11-29 with trait arguments `bloom50ToRipe50 bloom50ToRipe50_2022 bloom50ToRipe50`. See `results/reports/bloom50ToRipe50.md`.
 
-The four bloom 95% -> ripening 5% interval modes were completed on 2026-11-29 with trait arguments `bloom95ToRipe05 bloom95ToRipe05_2022 bloom95ToRipe05`. See `results/bloom95ToRipe05-reproduction.md`.
+The four bloom 95% -> ripening 5% interval modes were completed on 2026-11-29 with trait arguments `bloom95ToRipe05 bloom95ToRipe05_2022 bloom95ToRipe05`. See `results/reports/bloom95ToRipe05.md`.

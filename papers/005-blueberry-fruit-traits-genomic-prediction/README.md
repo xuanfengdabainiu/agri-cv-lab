@@ -59,10 +59,10 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 ## Brix Results
 
 - Data inspection: [`results/data-inspection.md`](results/data-inspection.md)
-- Brix GBLUP baseline: [`results/brix-gblup-seed42.md`](results/brix-gblup-seed42.md)
-- 2021-to-2022 prediction: [`results/brix-2021-to-2022-seed42.md`](results/brix-2021-to-2022-seed42.md)
-- Three-year model and split audit: [`results/brix-3year-fixed-seed42.md`](results/brix-3year-fixed-seed42.md)
-- Three-year averaged Brix: [`results/brix-3year-average-seed42.md`](results/brix-3year-average-seed42.md)
+- Brix GBLUP baseline: [`results/reports/brix-baseline.md`](results/reports/brix-baseline.md)
+- 2021-to-2022 prediction: [`results/reports/brix-cross-year.md`](results/reports/brix-cross-year.md)
+- Three-year model and split audit: [`results/reports/brix-three-year-fixed.md`](results/reports/brix-three-year-fixed.md)
+- Three-year averaged Brix: [`results/reports/brix-three-year-average.md`](results/reports/brix-three-year-average.md)
 - Current experiment summary: [`results/experiment-summary.md`](results/experiment-summary.md)
 - Experiment metrics: [`results/metrics.md`](results/metrics.md)
 - Repeat-level metrics and predictions: [`results/tables/`](results/tables/)
@@ -78,7 +78,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Acidity Results
 
-- Phase report: [`results/acidity-reproduction.md`](results/acidity-reproduction.md)
+- Phase report: [`results/reports/acidity.md`](results/reports/acidity.md)
 - 2022 -> 2022 Pearson: **0.4613** vs author **0.4710**
 - 2021 -> 2022 Pearson: **0.3749** vs author **0.3554**
 - ID-safe three-year fixed Pearson: **0.5044** vs author **0.6449**
@@ -86,7 +86,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## pH Results
 
-- Phase report: [`results/ph-reproduction.md`](results/ph-reproduction.md)
+- Phase report: [`results/reports/ph.md`](results/reports/ph.md)
 - 2022 -> 2022 Pearson: **0.4568** vs author **0.4594**
 - 2021 -> 2022 Pearson: **0.3809** vs author **0.3871**
 - ID-safe three-year fixed Pearson: **0.4824** vs author **0.6082**
@@ -94,7 +94,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Brix-to-Acidity Ratio Results
 
-- Phase report: [`results/ratio-reproduction.md`](results/ratio-reproduction.md)
+- Phase report: [`results/reports/ratio.md`](results/reports/ratio.md)
 - 2022 -> 2022 Pearson: **0.4634**; author 1000-repeat reference unavailable
 - 2021 -> 2022 Pearson: **0.3713**; author 1000-repeat reference unavailable
 - ID-safe three-year fixed Pearson: **0.4993** vs author **0.5992**
@@ -102,7 +102,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Fruit Mass Results
 
-- Phase report: [`results/fruit-mass-reproduction.md`](results/fruit-mass-reproduction.md)
+- Phase report: [`results/reports/fruit-mass.md`](results/reports/fruit-mass.md)
 - 2022 -> 2022 Pearson: **0.5973** vs author **0.5930**
 - 2021 -> 2022 Pearson: **0.5612**; author 1000-repeat reference unavailable
 - ID-safe three-year fixed Pearson: **0.6317** vs author **0.7193**
@@ -110,7 +110,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Plant Height Results
 
-- Phase report: [`results/height-reproduction.md`](results/height-reproduction.md)
+- Phase report: [`results/reports/height.md`](results/reports/height.md)
 - 2022 -> 2022 Pearson: **0.5897** vs author **0.5668**
 - 2021 -> 2022 Pearson: **0.4780** vs author **0.4754**
 - ID-safe fixed-effect Pearson: **0.6294** vs author 10-repeat **0.6860**
@@ -118,7 +118,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Bloom 50% Results
 
-- Phase report: [`results/bloom50-reproduction.md`](results/bloom50-reproduction.md)
+- Phase report: [`results/reports/bloom50.md`](results/reports/bloom50.md)
 - 2022 -> 2022 Pearson: **0.5720** vs author **0.5825**
 - 2021 -> 2022 Pearson: **0.5351** vs author **0.4589**
 - ID-safe fixed-effect Pearson: **0.5730** vs author **0.5793**
@@ -126,7 +126,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Bloom 5% Results
 
-- Phase report: [`results/bloom5-reproduction.md`](results/bloom5-reproduction.md)
+- Phase report: [`results/reports/bloom5.md`](results/reports/bloom5.md)
 - 2022 -> 2022 Pearson: **0.4963** vs author **0.4889**
 - 2021 -> 2022 Pearson: **0.3178** vs author **0.3708**
 - ID-safe fixed-effect Pearson: **0.4862** vs author **0.6674**
@@ -134,7 +134,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Bloom 95% Results
 
-- Phase report: [`results/bloom95-reproduction.md`](results/bloom95-reproduction.md)
+- Phase report: [`results/reports/bloom95.md`](results/reports/bloom95.md)
 - 2022 -> 2022 Pearson: **0.4474** vs author **0.4572**
 - 2021 -> 2022 Pearson: **0.2800** vs author **0.2730**
 - ID-safe fixed-effect Pearson: **0.4267** vs author one-repeat **0.43**
@@ -142,7 +142,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Bloom Duration Results
 
-- Phase report: [`results/bloom-duration-reproduction.md`](results/bloom-duration-reproduction.md)
+- Phase report: [`results/reports/bloom-duration.md`](results/reports/bloom-duration.md)
 - 2022 -> 2022 Pearson: **0.3981** vs author **0.4076**
 - 2021 -> 2022 Pearson: **-0.0765** vs author **-0.0230**
 - ID-safe fixed-effect Pearson: **0.3492** vs author one-repeat **0.57**
@@ -150,7 +150,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Ripening 50% Results
 
-- Phase report: [`results/ripe50-reproduction.md`](results/ripe50-reproduction.md)
+- Phase report: [`results/reports/ripe50.md`](results/reports/ripe50.md)
 - 2022 -> 2022 Pearson: **0.7415** vs author **0.7379**
 - 2021 -> 2022 Pearson: **0.6499** vs author **0.6516**
 - ID-safe fixed-effect Pearson: **0.7405** vs author **0.7949**
@@ -158,7 +158,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Ripening 5% Results
 
-- Phase report: [`results/ripe5-reproduction.md`](results/ripe5-reproduction.md)
+- Phase report: [`results/reports/ripe5.md`](results/reports/ripe5.md)
 - 2022 -> 2022 Pearson: **0.7312** vs author **0.7346**
 - 2021 -> 2022 Pearson: **0.6928** vs author **0.7062**
 - ID-safe fixed-effect Pearson: **0.7306** vs author **0.8016**
@@ -166,7 +166,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Ripening 95% Results
 
-- Phase report: [`results/ripe95-reproduction.md`](results/ripe95-reproduction.md)
+- Phase report: [`results/reports/ripe95.md`](results/reports/ripe95.md)
 - 2022 -> 2022 Pearson: **0.6498** vs author **0.6383**
 - 2021 -> 2022 Pearson: **0.3331** vs author **0.3463**
 - ID-safe fixed-effect Pearson: **0.6211** vs author **0.7072**
@@ -174,7 +174,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Ripening Duration Results
 
-- Phase report: [`results/ripe-duration-reproduction.md`](results/ripe-duration-reproduction.md)
+- Phase report: [`results/reports/ripe-duration.md`](results/reports/ripe-duration.md)
 - 2022 -> 2022 Pearson: **0.4343** vs author **0.4513**
 - 2021 -> 2022 Pearson: **0.1902** vs author **0.2662**
 - ID-safe fixed-effect Pearson: **0.4336** vs author one-repeat **0.59**
@@ -182,7 +182,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Ripening 5% to 50% Interval Results
 
-- Phase report: [`results/ripe05toRipe50-reproduction.md`](results/ripe05toRipe50-reproduction.md)
+- Phase report: [`results/reports/ripe05toRipe50.md`](results/reports/ripe05toRipe50.md)
 - 2022 -> 2022 Pearson: **0.3984** vs author **0.4007**
 - 2021 -> 2022 Pearson: **0.2002** vs author **0.3424 / 0.2263** (two published configurations)
 - ID-safe fixed-effect Pearson: **0.3976** vs author **0.5368**
@@ -190,7 +190,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Ripening 50% to 95% Interval Results
 
-- Phase report: [`results/ripe50toRipe95-reproduction.md`](results/ripe50toRipe95-reproduction.md)
+- Phase report: [`results/reports/ripe50toRipe95.md`](results/reports/ripe50toRipe95.md)
 - 2022 -> 2022 Pearson: **0.4307** vs author **0.4309**
 - 2021 -> 2022 Pearson: **-0.1079** vs author **-0.0812**
 - ID-safe fixed-effect Pearson: **0.3549** vs author one-repeat **0.54**
@@ -198,7 +198,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Bloom 50% to Ripening 50% Interval Results
 
-- Phase report: [`results/bloom50ToRipe50-reproduction.md`](results/bloom50ToRipe50-reproduction.md)
+- Phase report: [`results/reports/bloom50ToRipe50.md`](results/reports/bloom50ToRipe50.md)
 - 2022 -> 2022 Pearson: **0.5817** vs author **0.5763**
 - 2021 -> 2022 Pearson: **0.5280** vs author **0.5360**
 - ID-safe fixed-effect Pearson: **0.5700** vs author one-repeat **0.73**
@@ -206,11 +206,29 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Bloom 95% to Ripening 5% Interval Results
 
-- Phase report: [`results/bloom95ToRipe05-reproduction.md`](results/bloom95ToRipe05-reproduction.md)
+- Phase report: [`results/reports/bloom95ToRipe05.md`](results/reports/bloom95ToRipe05.md)
 - 2022 -> 2022 Pearson: **0.6104** vs author **0.6160**
 - 2021 -> 2022 Pearson: **0.5362** vs author **0.5660**
 - ID-safe fixed-effect Pearson: **0.6097** vs author one-repeat **0.68**
 - Available-years average Pearson: **0.6374** vs author one-repeat **0.62**
+
+## Results Layout
+
+The `results/` folder is organised by purpose. See [`results/README.md`](results/README.md) for the full index.
+
+```text
+results/
+|- README.md                    index of everything below
+|- metrics.md                   canonical table, one row per experiment
+|- final-reproduction-summary.md project conclusion
+|- experiment-summary.md        running summary
+|- data-inspection.md           input check
+|- reports/                     one report per trait
+|- tables/<trait>/              our repeat-level metrics, predictions, assignments
+|- audits/                      split audit per trait
+|- reference/<trait>/           the author's published outputs
+`- figures/
+```
 
 ## Repository Rules
 

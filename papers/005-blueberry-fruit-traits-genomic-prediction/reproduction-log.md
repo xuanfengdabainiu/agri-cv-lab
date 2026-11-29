@@ -176,7 +176,7 @@ Run Output:
 
 - Metrics: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\brix-gblup-seed42\brix-gblup-metrics.csv`
 - Predictions: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\brix-gblup-seed42\brix-gblup-predictions.csv`
-- Stable summary: `results/brix-gblup-seed42.md`
+- Stable summary: `results/reports/brix-baseline.md`
 
 Results:
 
@@ -249,7 +249,7 @@ Run Output:
 
 - Metrics: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\brix-2021-to-2022-seed42\brix-2021-to-2022-metrics.csv`
 - Predictions: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\brix-2021-to-2022-seed42\brix-2021-to-2022-predictions.csv`
-- Stable summary: `results/brix-2021-to-2022-seed42.md`
+- Stable summary: `results/reports/brix-cross-year.md`
 
 Results:
 
@@ -368,10 +368,10 @@ Configuration:
 
 Run Output:
 
-- Metrics: `results/tables/brix-3year-fixed-metrics.csv`
-- Predictions: `results/tables/brix-3year-fixed-predictions.csv`
-- Assignments: `results/tables/brix-3year-fixed-assignments.csv`
-- Stable summary: `results/brix-3year-fixed-seed42.md`
+- Metrics: `results/tables/brix/3year-fixed-metrics.csv`
+- Predictions: `results/tables/brix/3year-fixed-predictions.csv`
+- Assignments: `results/tables/brix/3year-fixed-assignments.csv`
+- Stable summary: `results/reports/brix-three-year-fixed.md`
 
 Results:
 
@@ -395,7 +395,7 @@ Problems:
 Author Split Audit:
 
 - Downloaded the public 10-repeat metrics and `Perm1` design matrix from the author repository.
-- Added `scripts/audit_author_3year_design.R` and generated `results/tables/author-3year-design-audit.csv`.
+- Added `scripts/audit_author_3year_design.R` and generated `results/audits/brix-3year-design-audit.csv`.
 - Author design rows: 4,849
 - Rows labelled test: 592 across 535 plant IDs
 - Test rows by year: 178 from 2020, 170 from 2021, 244 from 2022
@@ -454,11 +454,11 @@ Configuration:
 
 Run Output:
 
-- Metrics: `results/tables/brix-3year-average-metrics.csv`
-- Predictions: `results/tables/brix-3year-average-predictions.csv`
-- Assignments: `results/tables/brix-3year-average-assignments.csv`
-- Stable summary: `results/brix-3year-average-seed42.md`
-- Author reference: `results/reference/author-3year-average-1000perm-metrics.csv`
+- Metrics: `results/tables/brix/3year-average-metrics.csv`
+- Predictions: `results/tables/brix/3year-average-predictions.csv`
+- Assignments: `results/tables/brix/3year-average-assignments.csv`
+- Stable summary: `results/reports/brix-three-year-average.md`
+- Author reference: `results/reference/brix/3year-average-1000perm-metrics.csv`
 
 Results:
 
@@ -576,7 +576,7 @@ Results:
 - Three-year fixed effect: Pearson 0.5044 +/- 0.0338; author 0.6449
 - Three-year average: Pearson 0.5462 +/- 0.0229; author 0.5624
 - All 40 runs completed without missing predictive-ability values.
-- Stable summary: `results/acidity-reproduction.md`
+- Stable summary: `results/reports/acidity.md`
 
 Author Split Audit:
 
@@ -585,7 +585,7 @@ Author Split Audit:
 - Test rows by year: 193 from 2020, 176 from 2021, 218 from 2022
 - Test IDs retaining another training record: 382
 - Test IDs retaining their 2022 acidity target in training: 201
-- Audit output: `results/tables/author-acidity-3year-design-audit.csv`
+- Audit output: `results/audits/acidity-3year-design-audit.csv`
 
 Conclusion:
 
@@ -631,7 +631,7 @@ Results:
 - Three-year fixed effect: Pearson 0.4824 +/- 0.0441; author 0.6082
 - Three-year average: Pearson 0.5596 +/- 0.0343; author 0.5685
 - All 40 runs completed without missing predictive-ability values.
-- Stable summary: `results/ph-reproduction.md`
+- Stable summary: `results/reports/ph.md`
 
 Author Split Audit:
 
@@ -640,7 +640,7 @@ Author Split Audit:
 - Test rows by year: 191 from 2020, 170 from 2021, 230 from 2022
 - Test IDs retaining another training record: 410
 - Test IDs retaining their 2022 pH target in training: 209
-- Audit output: `results/tables/author-ph-3year-design-audit.csv`
+- Audit output: `results/audits/ph-3year-design-audit.csv`
 
 Conclusion:
 
@@ -679,7 +679,7 @@ Results:
 - Three-year fixed effect: Pearson 0.4993 +/- 0.0353; author 0.5992
 - Three-year average: Pearson 0.5725 +/- 0.0318; author 0.4960 with SD 0.1013
 - All 40 runs completed without missing predictive-ability values.
-- Stable summary: `results/ratio-reproduction.md`
+- Stable summary: `results/reports/ratio.md`
 
 Author Split Audit:
 
@@ -688,7 +688,7 @@ Author Split Audit:
 - Test rows by year: 185 from 2020, 180 from 2021, 226 from 2022
 - Test IDs retaining another training record: 378
 - Test IDs retaining their 2022 ratio target in training: 191
-- Audit output: `results/tables/author-ratio-3year-design-audit.csv`
+- Audit output: `results/audits/ratio-3year-design-audit.csv`
 
 Conclusion:
 
@@ -725,7 +725,7 @@ Results:
 - Three-year fixed effect: Pearson 0.6317 +/- 0.0406; author 0.7193
 - Three-year average: Pearson 0.6666 +/- 0.0143; author 0.6624
 - All 40 runs completed without missing predictive-ability values.
-- Stable summary: `results/fruit-mass-reproduction.md`
+- Stable summary: `results/reports/fruit-mass.md`
 
 Author Split Audit:
 
@@ -734,7 +734,7 @@ Author Split Audit:
 - Test rows by year: 192 from 2020, 193 from 2021, 204 from 2022
 - Test IDs retaining another training record: 379
 - Test IDs retaining their 2022 fruit-mass target in training: 197
-- Audit output: `results/tables/author-fruit-mass-3year-design-audit.csv`
+- Audit output: `results/audits/fruit-mass-3year-design-audit.csv`
 
 Conclusion:
 
@@ -773,7 +773,7 @@ Results:
 - Available-years fixed effect: Pearson 0.6294 +/- 0.0166; author 10-repeat mean 0.6860
 - Available-years average: Pearson 0.5906 +/- 0.0104; author 0.5845
 - All 40 runs completed without missing predictive-ability values.
-- Stable summary: `results/height-reproduction.md`
+- Stable summary: `results/reports/height.md`
 
 Author Split Audit:
 
@@ -782,7 +782,7 @@ Author Split Audit:
 - Test rows by year: 0 from 2020, 379 from 2021, 389 from 2022
 - Test IDs retaining another training record: 585
 - Test IDs retaining their 2022 height target in training: 307
-- Audit output: `results/tables/author-height-3year-design-audit.csv`
+- Audit output: `results/audits/height-3year-design-audit.csv`
 
 Conclusion:
 
@@ -820,7 +820,7 @@ Results:
 - Available-years fixed effect: Pearson 0.5730 +/- 0.0280; author 0.5793
 - Available-years average: Pearson 0.4981 +/- 0.0213; author 0.4789
 - All 40 runs completed without missing predictive-ability values.
-- Stable summary: `results/bloom50-reproduction.md`
+- Stable summary: `results/reports/bloom50.md`
 
 Author Split Audit:
 
@@ -829,7 +829,7 @@ Author Split Audit:
 - Test rows by year: 0 from 2020, 382 from 2021, 247 from 2022
 - Test IDs retaining another training record: 266
 - Test IDs retaining their 2022 bloom-50% target in training: 133
-- Audit output: `results/tables/author-bloom50-3year-design-audit.csv`
+- Audit output: `results/audits/bloom50-3year-design-audit.csv`
 
 Conclusion:
 
@@ -867,7 +867,7 @@ Results:
 - Available-years fixed effect: Pearson 0.4862 +/- 0.0428; author 0.6674
 - Available-years average: Pearson 0.4821 +/- 0.0334; author 0.4734
 - All 40 runs completed without missing predictive-ability values.
-- Stable summary: `results/bloom5-reproduction.md`
+- Stable summary: `results/reports/bloom5.md`
 
 Author Split Audit:
 
@@ -876,7 +876,7 @@ Author Split Audit:
 - Test rows by year: 0 from 2020, 257 from 2021, 286 from 2022
 - Test IDs retaining another training record: 240
 - Test IDs retaining their 2022 bloom-5% target in training: 112
-- Audit output: `results/tables/author-bloom5-3year-design-audit.csv`
+- Audit output: `results/audits/bloom5-3year-design-audit.csv`
 
 Conclusion:
 
@@ -901,7 +901,7 @@ Bloom 95% Results:
 - Available-years fixed effect: Pearson 0.4267 +/- 0.0382; author one-repeat 0.43
 - Available-years average: Pearson 0.5286 +/- 0.0185; author 0.5194
 - Design audit: 251 test-labelled IDs retain their 2022 target in training.
-- Stable summary: `results/bloom95-reproduction.md`
+- Stable summary: `results/reports/bloom95.md`
 
 Bloom Duration Results:
 
@@ -910,7 +910,7 @@ Bloom Duration Results:
 - Available-years fixed effect: Pearson 0.3492 +/- 0.0413; author one-repeat 0.57
 - Available-years average: Pearson 0.2609 +/- 0.0307; author one-repeat 0.29
 - Design audit: 107 test-labelled IDs retain their 2022 target in training.
-- Stable summary: `results/bloom-duration-reproduction.md`
+- Stable summary: `results/reports/bloom-duration.md`
 
 Conclusion:
 
@@ -937,7 +937,7 @@ Results:
 - Three-year average: Pearson 0.7333 +/- 0.0242; author 0.7365
 - All 40 runs completed without missing predictive-ability values.
 - Split audit: 284 test-labelled IDs retain their 2022 target in training.
-- Stable summary: `results/ripe50-reproduction.md`
+- Stable summary: `results/reports/ripe50.md`
 
 Next Step:
 
@@ -1002,9 +1002,9 @@ Config Changes:
 Output Folder or Generated Files:
 
 - Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe5-*-seed42`
-- Committed copies: `results/tables/ripe5-*.csv` and `results/tables/author-ripe5-3year-design-audit.csv`
-- Author references: `results/reference/author-ripe5-*.csv`
-- Report: `results/ripe5-reproduction.md`
+- Committed copies: `results/tables/ripe5/` and `results/audits/ripe5-3year-design-audit.csv`
+- Author references: `results/reference/ripe5/`
+- Report: `results/reports/ripe5.md`
 
 Results:
 
@@ -1059,9 +1059,9 @@ Config Changes:
 Output Folder or Generated Files:
 
 - Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe95-*-seed42`
-- Committed copies: `results/tables/ripe95-*.csv` and `results/tables/author-ripe95-3year-design-audit.csv`
-- Author references: `results/reference/author-ripe95-*.csv`
-- Report: `results/ripe95-reproduction.md`
+- Committed copies: `results/tables/ripe95/` and `results/audits/ripe95-3year-design-audit.csv`
+- Author references: `results/reference/ripe95/`
+- Report: `results/reports/ripe95.md`
 
 Results:
 
@@ -1117,9 +1117,9 @@ Config Changes:
 Output Folder or Generated Files:
 
 - Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe-duration-*-seed42`
-- Committed copies: `results/tables/ripe-duration-*.csv` and `results/tables/author-ripe-duration-3year-design-audit.csv`
-- Author references: `results/reference/author-ripe-duration-*.csv`
-- Report: `results/ripe-duration-reproduction.md`
+- Committed copies: `results/tables/ripe-duration/` and `results/audits/ripe-duration-3year-design-audit.csv`
+- Author references: `results/reference/ripe-duration/`
+- Report: `results/reports/ripe-duration.md`
 
 Results:
 
@@ -1176,9 +1176,9 @@ Config Changes:
 Output Folder or Generated Files:
 
 - Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe05toRipe50-*-seed42`
-- Committed copies: `results/tables/ripe05toRipe50-*.csv` and `results/tables/author-ripe05toRipe50-3year-design-audit.csv`
-- Author references: `results/reference/author-ripe05toRipe50-*.csv`
-- Report: `results/ripe05toRipe50-reproduction.md`
+- Committed copies: `results/tables/ripe05toRipe50/` and `results/audits/ripe05toRipe50-3year-design-audit.csv`
+- Author references: `results/reference/ripe05toRipe50/`
+- Report: `results/reports/ripe05toRipe50.md`
 
 Results:
 
@@ -1233,9 +1233,9 @@ Config Changes:
 Output Folder or Generated Files:
 
 - Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe50toRipe95-*-seed42`
-- Committed copies: `results/tables/ripe50toRipe95-*.csv` and `results/tables/author-ripe50toRipe95-3year-design-audit.csv`
-- Author references: `results/reference/author-ripe50toRipe95-*.csv`
-- Report: `results/ripe50toRipe95-reproduction.md`
+- Committed copies: `results/tables/ripe50toRipe95/` and `results/audits/ripe50toRipe95-3year-design-audit.csv`
+- Author references: `results/reference/ripe50toRipe95/`
+- Report: `results/reports/ripe50toRipe95.md`
 
 Results:
 
@@ -1290,9 +1290,9 @@ Config Changes:
 Output Folder or Generated Files:
 
 - Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\bloom50ToRipe50-*-seed42`
-- Committed copies: `results/tables/bloom50ToRipe50-*.csv` and `results/tables/author-bloom50ToRipe50-3year-design-audit.csv`
-- Author references: `results/reference/author-bloom50ToRipe50-*.csv`
-- Report: `results/bloom50ToRipe50-reproduction.md`
+- Committed copies: `results/tables/bloom50ToRipe50/` and `results/audits/bloom50ToRipe50-3year-design-audit.csv`
+- Author references: `results/reference/bloom50ToRipe50/`
+- Report: `results/reports/bloom50ToRipe50.md`
 
 Results:
 
@@ -1347,9 +1347,9 @@ Config Changes:
 Output Folder or Generated Files:
 
 - Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\bloom95ToRipe05-*-seed42`
-- Committed copies: `results/tables/bloom95ToRipe05-*.csv` and `results/tables/author-bloom95ToRipe05-3year-design-audit.csv`
-- Author references: `results/reference/author-bloom95ToRipe05-*.csv`
-- Report: `results/bloom95ToRipe05-reproduction.md`
+- Committed copies: `results/tables/bloom95ToRipe05/` and `results/audits/bloom95ToRipe05-3year-design-audit.csv`
+- Author references: `results/reference/bloom95ToRipe05/`
+- Report: `results/reports/bloom95ToRipe05.md`
 
 Results:
 
@@ -1427,3 +1427,58 @@ Conclusion:
 Next Step:
 
 - The reproduction project is closed. Any further work on this paper is a separate decision.
+
+## 2026-11-29: results folder reorganization
+
+Goal:
+
+- Make the results folder navigable now that it holds 18 traits and 345 files.
+
+Environment:
+
+- No training or evaluation command was run in this step; no number changed.
+
+Commands:
+
+```text
+No model or analysis command was run.
+```
+
+Config Changes:
+
+- None. No training configuration, dataset, split, or weight was changed, and no result file was edited apart from the link paths inside the Markdown reports.
+
+Output Folder or Generated Files:
+
+- Added: `results/README.md` as the index of the folder
+- Moved: the 21 per-trait reports into `results/reports/`, renamed by trait
+- Moved: the 214 result tables into `results/tables/<trait>/`, one folder per trait
+- Moved: the 18 split audits out of `results/tables/` into `results/audits/`
+- Moved: the 87 author reference files into `results/reference/<trait>/`, one folder per trait
+- Updated: `README.md`, `scripts/README.md`, `configs/data-sources.md`, `results/final-reproduction-summary.md`, and every link inside the moved reports
+
+Results:
+
+- The folder went from 21 loose Markdown files plus two mixed folders to 5 top-level documents, 18 trait folders under `tables/`, 18 under `reference/`, 18 audits, and 21 reports grouped in one place.
+- Every one of the 345 moved files was relocated with `git mv`, so the history follows them.
+- All 87 author reference files kept their recorded SHA-256 values; the values were not recomputed because the file contents did not change.
+
+Problems:
+
+- The three data folders used overlapping naming. The result tables and the split audits both started with `author-`, and the author reference files also started with `author-`, so the same prefix meant different things in two folders.
+- Three traits had author reference files named with the old first-phase convention, for example `author-ripe50-within-1000.csv` instead of `author-ripe50-within-2022-1000perm-metrics.csv`.
+- The four Brix reports were named after their mode with a `-seed42` suffix, while every other trait used a single `<trait>-reproduction.md` file.
+
+Fixes:
+
+- Split the three data folders by role: our own tables, the split audits, and the author's files.
+- Renamed every file to a mode-based name inside a per-trait folder, and renamed the reports by trait.
+- Rewrote every link and every path mentioned in the documentation, then checked that each one resolves.
+
+Conclusion:
+
+- The results folder is now organised by trait and by role, with a single index that explains the layout.
+
+Next Step:
+
+- None. This was a documentation-only change.

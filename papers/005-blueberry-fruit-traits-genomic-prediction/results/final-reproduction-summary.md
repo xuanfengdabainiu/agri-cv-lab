@@ -167,8 +167,10 @@ This is the same finding reached independently in nine earlier phases of this pr
 
 - This summary: [`results/final-reproduction-summary.md`](final-reproduction-summary.md)
 - Full metrics table with samples, repeats, seed, Spearman, MSE, and author references: [`results/metrics.md`](metrics.md)
-- Repeat-level metrics, predictions, and split assignments: [`results/tables/`](tables/)
-- Author reference outputs and design matrices: [`results/reference/`](reference/)
-- Per-phase reports: one `results/<trait>-reproduction.md` file per trait
+- Folder index: [`results/README.md`](README.md)
+- Repeat-level metrics, predictions, and split assignments: [`results/tables/`](tables/), one folder per trait
+- Split audits of the author's public design matrix: [`results/audits/`](audits/)
+- Author reference outputs and design matrices: [`results/reference/`](reference/), one folder per trait
+- Per-trait reports: [`results/reports/`](reports/)
 - Process record: [`reproduction-log.md`](../reproduction-log.md)
 - Paper reading notes: [`paper-notes.md`](../paper-notes.md)
