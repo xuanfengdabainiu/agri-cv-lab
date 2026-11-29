@@ -2,7 +2,7 @@
 
 ## Reproduction Status
 
-Status: bloom timing is complete; ripening timing is active. Ripening 50% is complete.
+Status: `paused`. Bloom timing and ripening 50% are complete. Ripening 95% is partially run and not yet audited or archived.
 
 Three of four Brix experiments closely reproduce the paper. The corrected three-year fixed-effect experiment reproduces heritability but not predictive ability; an audit of the author's public split shows direct 2022-target leakage for 196 test-labelled plant IDs.
 

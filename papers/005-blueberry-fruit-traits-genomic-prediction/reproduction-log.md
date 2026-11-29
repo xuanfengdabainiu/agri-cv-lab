@@ -942,3 +942,34 @@ Results:
 Next Step:
 
 - Reproduce ripening 5%, ripening 95%, and ripening duration.
+
+## 2026-11-29: ripening-95% paused checkpoint
+
+Goal:
+
+- Start ripening-95% reproduction and pause on user request.
+
+Raw Runs Completed:
+
+- 2022 -> 2022: preliminary Pearson 0.6498
+- 2021 -> 2022: preliminary Pearson 0.3331
+- Three-year fixed effect: preliminary Pearson 0.6211
+- Three-year average: not started
+
+Storage:
+
+- Completed raw outputs remain under `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe95-*-seed42`.
+- No ripening-95% CSV was copied into Git because the four-mode phase is incomplete.
+
+Pending Work:
+
+- Run `ripe95-3year-average-seed42`.
+- Check all 40 runs, hashes, and missing values.
+- Download author references and design matrix.
+- Audit the split, update `metrics.md`, create the result report, and commit outputs.
+
+Conclusion:
+
+- The current R process was stopped as requested.
+- Ripening 50% remains fully complete and committed.
+- Project status is `paused` until ripening-95% is resumed.

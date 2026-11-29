@@ -16,9 +16,9 @@ The completed phases cover the core fruit-quality group, fruit mass, plant heigh
 
 ## Status
 
-`reproducing`
+`paused`
 
-The bloom group is complete. Ripening 50% is complete; ripening 5%, 95%, and duration remain.
+The bloom group and ripening 50% are complete. Ripening 95% is paused after three of four modes; its averaged mode, ripening 5%, and ripening duration remain.
 
 ## Progress
 
@@ -35,7 +35,8 @@ The bloom group is complete. Ripening 50% is complete; ripening 5%, 95%, and dur
 11. Bloom 95% timing and bloom duration are complete.
 12. Next trait group: ripening timing.
 13. Ripening 50% is complete with four prediction setups.
-14. GWAS remains outside the current prediction-first scope.
+14. Ripening 95% has three completed raw runs; the averaged mode is pending.
+15. GWAS remains outside the current prediction-first scope.
 
 ## Quick Start
 
@@ -67,7 +68,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Next Trait Phase
 
-The next reproduction phase continues with ripening 5%, ripening 95%, and ripening duration.
+Resume by running the ripening-95% averaged mode, then audit and archive all four ripening-95% outputs.
 
 ## Acidity Results
 
