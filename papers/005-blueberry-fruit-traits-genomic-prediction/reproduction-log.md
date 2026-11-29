@@ -980,6 +980,32 @@ Goal:
 
 - Finish and archive the ripening-5% trait group, which previously had raw runs only.
 
+Environment:
+
+- R 4.4.3 in `D:\conda_envs\blueberry-gs`, package `rrBLUP` 4.6.3.
+- CPU only; no GPU is used for genomic prediction.
+
+Commands:
+
+```text
+D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
+  papers\005-blueberry-fruit-traits-genomic-prediction\scripts\run_trait_gblup.R `
+  D:\science-data\datasets\blueberry-fruit-traits-genomic-prediction `
+  D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe5-<mode>-seed42 `
+  ripe5per ripe5per_2022 ripe5 <mode> 10 42
+```
+
+Config Changes:
+
+- None. The four runs already used the shared runner with 10 repeats and seed 42.
+
+Output Folder or Generated Files:
+
+- Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe5-*-seed42`
+- Committed copies: `results/tables/ripe5-*.csv` and `results/tables/author-ripe5-3year-design-audit.csv`
+- Author references: `results/reference/author-ripe5-*.csv`
+- Report: `results/ripe5-reproduction.md`
+
 Results:
 
 - 2022 -> 2022: Pearson 0.7312 +/- 0.0207; author 0.7346
@@ -988,7 +1014,18 @@ Results:
 - Available-years average: Pearson 0.7742 +/- 0.0111; author 0.7661
 - All 40 runs completed without missing predictive-ability values.
 - Design audit: 118 test-labelled IDs retain their 2022 target in training.
-- Stable summary: `results/ripe5-reproduction.md`
+
+Problems:
+
+- The four raw runs existed only on the D drive and had never been checked, audited, or committed, so the trait group had no archival record and its numbers could not be reviewed from GitHub.
+
+Fixes:
+
+- Checked all 40 runs for missing predictive-ability values, downloaded the author reference outputs and the public design matrix, ran the split audit, and committed the result tables together with the report.
+
+Conclusion:
+
+- Three of four modes reproduce the author references closely; the fixed-effect mode is lower under the ID-safe split, as in every earlier trait.
 
 Next Step:
 
@@ -1000,6 +1037,32 @@ Goal:
 
 - Run the missing ripening-95% averaged mode and archive all four modes.
 
+Environment:
+
+- R 4.4.3 in `D:\conda_envs\blueberry-gs`, package `rrBLUP` 4.6.3.
+- CPU only; no GPU is used for genomic prediction.
+
+Commands:
+
+```text
+D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
+  papers\005-blueberry-fruit-traits-genomic-prediction\scripts\run_trait_gblup.R `
+  D:\science-data\datasets\blueberry-fruit-traits-genomic-prediction `
+  D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe95-3year-average-seed42 `
+  ripe95per ripe95per_2022 ripe95 3year-average 10 42
+```
+
+Config Changes:
+
+- None. The three existing modes were left untouched and only the missing averaged mode was added.
+
+Output Folder or Generated Files:
+
+- Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe95-*-seed42`
+- Committed copies: `results/tables/ripe95-*.csv` and `results/tables/author-ripe95-3year-design-audit.csv`
+- Author references: `results/reference/author-ripe95-*.csv`
+- Report: `results/ripe95-reproduction.md`
+
 Results:
 
 - 2022 -> 2022: Pearson 0.6498 +/- 0.0220; author 0.6383
@@ -1009,7 +1072,18 @@ Results:
 - The averaged mode was the only missing run; it completed at 0.6477.
 - All 40 runs completed without missing predictive-ability values.
 - Design audit: 237 test-labelled IDs retain their 2022 target in training.
-- Stable summary: `results/ripe95-reproduction.md`
+
+Problems:
+
+- The averaged mode had never been run, so the trait group was one run short of complete and no part of it could be committed.
+
+Fixes:
+
+- Ran the missing mode, then audited all four modes, downloaded the author references and design matrix, and committed the complete group.
+
+Conclusion:
+
+- Three of four modes reproduce the author references closely; the fixed-effect mode is lower under the ID-safe split.
 
 Next Step:
 
@@ -1021,6 +1095,32 @@ Goal:
 
 - Reproduce the 5% -> 95% ripening duration trait and close the ripening timing group.
 
+Environment:
+
+- R 4.4.3 in `D:\conda_envs\blueberry-gs`, package `rrBLUP` 4.6.3.
+- CPU only; no GPU is used for genomic prediction.
+
+Commands:
+
+```text
+D:\miniconda3\Scripts\conda.exe run -p D:\conda_envs\blueberry-gs Rscript `
+  papers\005-blueberry-fruit-traits-genomic-prediction\scripts\run_trait_gblup.R `
+  D:\science-data\datasets\blueberry-fruit-traits-genomic-prediction `
+  D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe-duration-<mode>-seed42 `
+  ripe05toRipe95 ripe05toRipe95_2022 ripe-duration <mode> 10 42
+```
+
+Config Changes:
+
+- None. The trait has only 2021 and 2022 records, so the fixed-effect mode runs on the two available years and is labelled `available years`.
+
+Output Folder or Generated Files:
+
+- Raw runs: `D:\science-data\runs\blueberry-fruit-traits-genomic-prediction\ripe-duration-*-seed42`
+- Committed copies: `results/tables/ripe-duration-*.csv` and `results/tables/author-ripe-duration-3year-design-audit.csv`
+- Author references: `results/reference/author-ripe-duration-*.csv`
+- Report: `results/ripe-duration-reproduction.md`
+
 Results:
 
 - 2022 -> 2022: Pearson 0.4343 +/- 0.0358; author 0.4513
@@ -1030,10 +1130,20 @@ Results:
 - All 40 runs completed without missing predictive-ability values.
 - Design audit: 62 test-labelled IDs retain their 2022 target in training.
 - The cross-year mode matches only 368 plants, so its repeat spread is the widest in the project.
-- Stable summary: `results/ripe-duration-reproduction.md`
+
+Problems:
+
+- The trait had no runs at all, and only 2021 and 2022 records exist, so the fixed-effect mode has no 2020 level to fit.
+
+Fixes:
+
+- Ran all four modes over the available years, labelled the two-year modes explicitly, and recorded the small cross-year sample size as a limitation.
 
 Conclusion:
 
 - The ripening timing group is complete: ripening 5%, 50%, 95%, and duration.
 - Every fixed-effect mode is lower than the author reference under an ID-safe split.
+
+Next Step:
+
 - Next trait group: `ripe05toRipe50`, `ripe50toRipe95`, `bloom50ToRipe50`, `bloom95ToRipe05`.

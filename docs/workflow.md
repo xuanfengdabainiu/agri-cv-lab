@@ -64,6 +64,8 @@ Exception for non-detection experiments:
 
 `papers/004-feng-bzip-blueberry-reproduction` is the current example: it measures gene counts, Pfam domain calls, and expression-table agreement, so it uses `Run | Date | Analysis | Input | Result | Notes`.
 
+`papers/005-blueberry-fruit-traits-genomic-prediction` is a second example: it measures genomic prediction accuracy, so it uses `Run | Date | Model | Training -> Evaluation | Samples | SNPs | Repeats | Seed | Pearson Mean | Pearson SD | Spearman Mean | MSE Mean | Paper Reference | Notes`.
+
 ## YOLO Run Fields
 
 For YOLO experiments, record at least:
