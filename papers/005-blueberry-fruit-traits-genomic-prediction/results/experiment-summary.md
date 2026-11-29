@@ -2,7 +2,7 @@
 
 ## Reproduction Status
 
-Status: `reproducing`. All 20 selected traits are reproduced across the four prediction modes. The final reproduction summary is the remaining step for this project.
+Status: `done`. All 18 selected traits are reproduced across the four prediction modes, and the scope statement for the project is recorded in [`final-reproduction-summary.md`](final-reproduction-summary.md). GWAS is out of scope by decision.
 
 Three of four Brix experiments closely reproduce the paper. The corrected three-year fixed-effect experiment reproduces heritability but not predictive ability; an audit of the author's public split shows direct 2022-target leakage for 196 test-labelled plant IDs.
 
@@ -113,7 +113,8 @@ Bloom duration has weak cross-year predictability. The fixed-effect author refer
 - The ripening group extends the split audit to all selected ripening traits: 118 test IDs for ripening 5%, 237 for ripening 95%, and 62 for ripening duration.
 - Ripening 95% and ripening duration are the weakest traits so far, and both have cross-year results close to useless.
 - The interval traits extend the split audit to all four derived phenology intervals: 54, 155, 94, and 78 test IDs for ripening 5% to 50%, ripening 50% to 95%, bloom 50% to ripening 50%, and bloom 95% to ripening 5%.
-- The interval traits are the closest reproductions in the project: 11 of the 16 interval modes match the author reference within 0.04.
+- The interval traits are among the closest reproductions in the project.
+- Across the three clean modes, 50 of the 51 comparable modes land within 0.08 of the author value, while the fixed-effect mode is lower than the author reference in 18 of 18 traits.
 
 ## Next Scope
 
@@ -122,7 +123,7 @@ Bloom duration has weak cross-year predictability. The fixed-effect author refer
 - The selected bloom-timing group is complete.
 - The ripening-timing group is complete.
 - The interval-trait group is complete.
-- Every selected genomic-prediction trait in the paper is now reproduced.
+- Every selected genomic-prediction trait in the paper is now reproduced, and the final summary is written.
 - GWAS is excluded from this project's scope by decision.
 
 Ripening 50% reproduces three references closely; the fixed-effect result is lower under the ID-safe split.

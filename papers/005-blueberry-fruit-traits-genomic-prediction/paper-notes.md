@@ -32,7 +32,7 @@ SNP genotype data + measured fruit or ripening trait
 - Completed bloom phases: bloom 5%, bloom 50%, bloom 95%, and bloom duration.
 - Completed ripening phases: ripening 5%, ripening 50%, ripening 95%, and ripening duration.
 - Completed interval phases: ripening 5% to 50%, ripening 50% to 95%, bloom 50% to ripening 50%, and bloom 95% to ripening 5%.
-- All selected genomic-prediction traits are now reproduced. GWAS is excluded from this project's scope by decision.
+- All 18 selected genomic-prediction traits are now reproduced. GWAS is excluded from this project's scope by decision.
 - Main paper split: training data from 2021, 2022, or combined years; evaluation against 2022 observations.
 - Main metric: predictive ability, calculated as the correlation between observed and predicted values.
 - Paper reference range for Brix predictive ability: approximately 0.46 to 0.64, depending on the training set.

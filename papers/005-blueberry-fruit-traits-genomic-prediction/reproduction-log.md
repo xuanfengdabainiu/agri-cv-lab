@@ -1376,3 +1376,54 @@ Conclusion:
 Next Step:
 
 - Write the final reproduction summary and record the scope decisions for the project.
+
+## 2026-11-29: final reproduction summary and scope close-out
+
+Goal:
+
+- Write the final reproduction summary for the project and record the scope decisions.
+
+Environment:
+
+- No training or evaluation command was run in this step; this is a documentation-only close-out.
+
+Commands:
+
+```text
+No model or analysis command was run.
+```
+
+Config Changes:
+
+- None. No training configuration, dataset, split, or weight was changed.
+
+Output Folder or Generated Files:
+
+- Added: `results/final-reproduction-summary.md`
+- Updated: `README.md`, `paper-notes.md`, `results/experiment-summary.md`, `docs/experiment-index.md`
+- Added: this log entry
+
+Results:
+
+- Every number in the summary was recomputed from `results/metrics.md` and the committed repeat-level tables rather than copied by hand.
+- Scope confirmed by counting the committed rows: 18 traits x 4 modes = 72 experiments, 69 of them with a numeric author reference.
+- Mode-level outcome: within-year 17 of 17 comparable modes within 0.04 of the author value, cross-year 15 of 16 within 0.08, three-year averaged 18 of 18 within 0.08, three-year fixed effect only 6 of 18 within 0.08 and below the author reference in 18 of 18.
+- The three clean modes together put 50 of the 51 comparable modes within 0.08 of the author value.
+- Split audit totals across all 18 traits: 2,986 test-labelled plant IDs keep their 2022 target in training, ranging from 54 for ripening 5% to 50% to 307 for plant height.
+
+Problems:
+
+- Two scope questions were still open. GWAS had been deferred rather than decided, and `Ripe50toHarvest` was listed as a possible trait without confirmation.
+
+Fixes:
+
+- Recorded GWAS as out of scope by decision. Confirmed that `Ripe50toHarvest` exists only in the 2022 phenotype table and that the author published no output for it anywhere in their repository, so it is excluded with the reason recorded.
+- Corrected the trait count from 20 to 18 across the project documents after recounting the committed metric rows.
+
+Conclusion:
+
+- The genomic-prediction scope of the paper is reproduced, audited, and summarized. The project status moves to `done` with the scope stated in the summary.
+
+Next Step:
+
+- The reproduction project is closed. Any further work on this paper is a separate decision.

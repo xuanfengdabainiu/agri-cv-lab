@@ -4,7 +4,7 @@
 
 Reproduce the paper's genomic-prediction experiments for blueberry fruit quality and ripening traits using SNP genotype data.
 
-The completed phases cover the core fruit-quality group, fruit mass, plant height, the selected bloom-timing traits, the ripening-timing group, and the four derived phenology intervals. Every selected genomic-prediction trait in the paper is now reproduced; the final reproduction summary is the remaining step.
+The completed phases cover the core fruit-quality group, fruit mass, plant height, the selected bloom-timing traits, the ripening-timing group, and the four derived phenology intervals. Every selected genomic-prediction trait in the paper is now reproduced, and the final summary is written.
 
 ## Paper
 
@@ -16,9 +16,9 @@ The completed phases cover the core fruit-quality group, fruit mass, plant heigh
 
 ## Status
 
-`reproducing`
+`done`
 
-All 20 selected traits are complete across the four prediction modes. GWAS is excluded from this project's scope by decision.
+All 18 selected traits are complete across the four prediction modes, and the scope statement is in [`results/final-reproduction-summary.md`](results/final-reproduction-summary.md). GWAS is excluded from this project's scope by decision.
 
 ## Progress
 
@@ -39,8 +39,9 @@ All 20 selected traits are complete across the four prediction modes. GWAS is ex
 15. Ripening duration is complete with four prediction setups.
 16. The author's three-year fixed-effect split has been audited for every selected trait.
 17. The four interval traits are complete with four prediction setups each.
-18. GWAS is excluded from this project's scope by decision.
-19. Next step: the final reproduction summary.
+18. The author's three-year fixed-effect split has been audited for all 18 traits, and every one shows the same 2022-target leakage.
+19. GWAS is excluded from this project's scope by decision.
+20. The final reproduction summary is written.
 
 ## Quick Start
 
@@ -70,9 +71,10 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 - ID-safe three-year predictive ability: **0.4201**, below the paper's approximately **0.59**; the author split audit found direct 2022-target leakage.
 - Three-year averaged predictive ability: **0.4558**, closely matching the author's 1000-repeat **0.4555** and paper's rounded **0.46**.
 
-## Next Step
+## Final Summary
 
-Write the final reproduction summary: the full 20-trait by 4-mode comparison table, the conclusion about the author's three-year split leakage, and the explicit scope statement for the project.
+- Scope, method, outcome, and the complete 18-trait by 4-mode table: [`results/final-reproduction-summary.md`](results/final-reproduction-summary.md)
+- Three of the four modes reproduce the paper closely. The three-year fixed-effect mode does not, because the author's public design matrix keeps the 2022 target in training for 54 to 307 test-labelled plants per trait.
 
 ## Acidity Results
 
