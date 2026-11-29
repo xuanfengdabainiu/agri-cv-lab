@@ -1,0 +1,10 @@
+"Metric","Value"
+"total_rows",5528
+"unique_genotypes",3318
+"test_rows",664
+"test_unique_genotypes",592
+"test_rows_2020",106
+"test_rows_2021",245
+"test_rows_2022",313
+"test_ids_with_other_training_record",421
+"test_ids_with_2022_value_still_in_training",237

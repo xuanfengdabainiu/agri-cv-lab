@@ -117,3 +117,9 @@ The four bloom-95% modes were completed on 2026-11-28 with trait arguments `bloo
 The four bloom-duration modes completed across 2026-11-28 and 2026-11-29 with trait arguments `bloom05toBloom95 bloom05toBloom95_2022 bloom-duration`. See `results/bloom-duration-reproduction.md`.
 
 The four ripening-50% modes were completed on 2026-11-29 with trait arguments `ripe50per ripe50per_2022 ripe50`. See `results/ripe50-reproduction.md`.
+
+The four ripening-5% modes were completed on 2026-11-29 with trait arguments `ripe5per ripe5per_2022 ripe5`. See `results/ripe5-reproduction.md`.
+
+The four ripening-95% modes were completed on 2026-11-29 with trait arguments `ripe95per ripe95per_2022 ripe95`. See `results/ripe95-reproduction.md`.
+
+The four ripening-duration modes were completed on 2026-11-29 with trait arguments `ripe05toRipe95 ripe05toRipe95_2022 ripe-duration`. See `results/ripe-duration-reproduction.md`.

@@ -4,7 +4,7 @@
 
 Reproduce the paper's genomic-prediction experiments for blueberry fruit quality and ripening traits using SNP genotype data.
 
-The completed phases cover the core fruit-quality group, fruit mass, plant height, and the selected bloom-timing traits. The next phase moves to ripening timing.
+The completed phases cover the core fruit-quality group, fruit mass, plant height, the selected bloom-timing traits, and the full ripening-timing group. The next phase covers the interval traits between bloom and ripening.
 
 ## Paper
 
@@ -16,9 +16,9 @@ The completed phases cover the core fruit-quality group, fruit mass, plant heigh
 
 ## Status
 
-`paused`
+`reproducing`
 
-The bloom group and ripening 50% are complete. Ripening 95% is paused after three of four modes; its averaged mode, ripening 5%, and ripening duration remain.
+The core fruit-quality group, fruit mass, plant height, the selected bloom group, and the full ripening-timing group are complete. The four interval traits between bloom and ripening remain, and GWAS is still outside the current prediction-first scope.
 
 ## Progress
 
@@ -33,10 +33,13 @@ The bloom group and ripening 50% are complete. Ripening 95% is paused after thre
 9. Bloom 50% timing is complete with four prediction setups.
 10. Bloom 5% timing is complete with four prediction setups.
 11. Bloom 95% timing and bloom duration are complete.
-12. Next trait group: ripening timing.
-13. Ripening 50% is complete with four prediction setups.
-14. Ripening 95% has three completed raw runs; the averaged mode is pending.
-15. GWAS remains outside the current prediction-first scope.
+12. Ripening 50% is complete with four prediction setups.
+13. Ripening 5% is complete with four prediction setups.
+14. Ripening 95% is complete with four prediction setups.
+15. Ripening duration is complete with four prediction setups.
+16. The author's three-year fixed-effect split has been audited for every selected trait.
+17. Next trait group: `ripe05toRipe50`, `ripe50toRipe95`, `bloom50ToRipe50`, `bloom95ToRipe05`.
+18. GWAS remains outside the current prediction-first scope.
 
 ## Quick Start
 
@@ -68,7 +71,7 @@ See [`scripts/README.md`](scripts/README.md) for the inspection command and outp
 
 ## Next Trait Phase
 
-Resume by running the ripening-95% averaged mode, then audit and archive all four ripening-95% outputs.
+Continue with the interval traits: `ripe05toRipe50`, `ripe50toRipe95`, `bloom50ToRipe50`, and `bloom95ToRipe05`. Each uses the same four modes, 10 repeats, and seed 42.
 
 ## Acidity Results
 
@@ -149,6 +152,30 @@ Resume by running the ripening-95% averaged mode, then audit and archive all fou
 - 2021 -> 2022 Pearson: **0.6499** vs author **0.6516**
 - ID-safe fixed-effect Pearson: **0.7405** vs author **0.7949**
 - Three-year average Pearson: **0.7333** vs author **0.7365**
+
+## Ripening 5% Results
+
+- Phase report: [`results/ripe5-reproduction.md`](results/ripe5-reproduction.md)
+- 2022 -> 2022 Pearson: **0.7312** vs author **0.7346**
+- 2021 -> 2022 Pearson: **0.6928** vs author **0.7062**
+- ID-safe fixed-effect Pearson: **0.7306** vs author **0.8016**
+- Available-years average Pearson: **0.7742** vs author **0.7661**
+
+## Ripening 95% Results
+
+- Phase report: [`results/ripe95-reproduction.md`](results/ripe95-reproduction.md)
+- 2022 -> 2022 Pearson: **0.6498** vs author **0.6383**
+- 2021 -> 2022 Pearson: **0.3331** vs author **0.3463**
+- ID-safe fixed-effect Pearson: **0.6211** vs author **0.7072**
+- Three-year average Pearson: **0.6477** vs author **0.6479**
+
+## Ripening Duration Results
+
+- Phase report: [`results/ripe-duration-reproduction.md`](results/ripe-duration-reproduction.md)
+- 2022 -> 2022 Pearson: **0.4343** vs author **0.4513**
+- 2021 -> 2022 Pearson: **0.1902** vs author **0.2662**
+- ID-safe fixed-effect Pearson: **0.4336** vs author one-repeat **0.59**
+- Available-years average Pearson: **0.4504** vs author one-repeat **0.46**
 
 ## Repository Rules
 

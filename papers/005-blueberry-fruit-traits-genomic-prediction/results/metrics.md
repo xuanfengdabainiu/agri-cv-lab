@@ -50,5 +50,17 @@ This is a genomic-prediction project, so object-detection fields such as mAP and
 | ripe50-gblup-002 | 2026-11-29 | GBLUP | 2021 -> 2022 | 2,021 | 1,822 | 10 | 42 | 0.6499 | 0.0318 | 0.6710 | 122.9470 | 0.6516 | Close reproduction |
 | ripe50-gblup-003 | 2026-11-29 | GBLUP + year fixed effect | 2020–2022 -> 2022 | 3,662 | 1,822 | 10 | 42 | 0.7405 | 0.0164 | 0.7217 | 75.1820 | 0.7949 | Author split leakage confirmed |
 | ripe50-gblup-004 | 2026-11-29 | GBLUP | 2020–2022 mean -> mean | 3,662 | 1,822 | 10 | 42 | 0.7333 | 0.0242 | 0.7019 | 48.0984 | 0.7365 | Close reproduction |
+| ripe5-gblup-001 | 2026-11-29 | GBLUP | 2022 -> 2022 | 3,379 | 1,822 | 10 | 42 | 0.7312 | 0.0207 | 0.6916 | 35.0075 | 0.7346 | Close reproduction |
+| ripe5-gblup-002 | 2026-11-29 | GBLUP | 2021 -> 2022 | 823 | 1,822 | 10 | 42 | 0.6928 | 0.0351 | 0.6749 | 44.8751 | 0.7062 | ID-matched; close reproduction |
+| ripe5-gblup-003 | 2026-11-29 | GBLUP + year fixed effect | available years -> 2022 | 3,479 | 1,822 | 10 | 42 | 0.7306 | 0.0226 | 0.6866 | 35.0765 | 0.8016 | Author split leakage confirmed |
+| ripe5-gblup-004 | 2026-11-29 | GBLUP | available-years mean -> mean | 3,479 | 1,822 | 10 | 42 | 0.7742 | 0.0111 | 0.7293 | 31.3350 | 0.7661 | Close reproduction |
+| ripe95-gblup-001 | 2026-11-29 | GBLUP | 2022 -> 2022 | 2,957 | 1,822 | 10 | 42 | 0.6498 | 0.0220 | 0.6266 | 88.5593 | 0.6383 | Close reproduction |
+| ripe95-gblup-002 | 2026-11-29 | GBLUP | 2021 -> 2022 | 1,703 | 1,822 | 10 | 42 | 0.3331 | 0.0488 | 0.3154 | 250.1187 | 0.3463 | ID-matched; close reproduction |
+| ripe95-gblup-003 | 2026-11-29 | GBLUP + year fixed effect | 2020–2022 -> 2022 | 3,318 | 1,822 | 10 | 42 | 0.6211 | 0.0228 | 0.5988 | 140.8026 | 0.7072 | Author split leakage confirmed |
+| ripe95-gblup-004 | 2026-11-29 | GBLUP | 2020–2022 mean -> mean | 3,318 | 1,822 | 10 | 42 | 0.6477 | 0.0180 | 0.6272 | 87.5192 | 0.6479 | Close reproduction |
+| ripe-duration-gblup-001 | 2026-11-29 | GBLUP | 2022 -> 2022 | 2,844 | 1,822 | 10 | 42 | 0.4343 | 0.0358 | 0.4490 | 82.3057 | 0.4513 | Close reproduction |
+| ripe-duration-gblup-002 | 2026-11-29 | GBLUP | 2021 -> 2022 | 368 | 1,822 | 10 | 42 | 0.1902 | 0.1281 | 0.1542 | 85.9875 | 0.2662 | ID-matched; not close |
+| ripe-duration-gblup-003 | 2026-11-29 | GBLUP + year fixed effect | available years -> 2022 | 2,944 | 1,822 | 10 | 42 | 0.4336 | 0.0321 | 0.4459 | 82.5438 | 0.59 (1 repeat) | Author split leakage confirmed; limited reference |
+| ripe-duration-gblup-004 | 2026-11-29 | GBLUP | available-years mean -> mean | 2,944 | 1,822 | 10 | 42 | 0.4504 | 0.0188 | 0.4638 | 77.2106 | 0.46 (1 repeat) | Close; limited reference |
 
 Detailed repeat-level metrics and predictions are committed under [`tables/`](tables/).

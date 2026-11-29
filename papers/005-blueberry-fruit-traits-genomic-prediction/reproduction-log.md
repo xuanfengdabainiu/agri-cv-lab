@@ -973,3 +973,67 @@ Conclusion:
 - The current R process was stopped as requested.
 - Ripening 50% remains fully complete and committed.
 - Project status is `paused` until ripening-95% is resumed.
+
+## 2026-11-29: ripening-5% four-mode reproduction
+
+Goal:
+
+- Finish and archive the ripening-5% trait group, which previously had raw runs only.
+
+Results:
+
+- 2022 -> 2022: Pearson 0.7312 +/- 0.0207; author 0.7346
+- 2021 -> 2022: Pearson 0.6928 +/- 0.0351; author 0.7062
+- Available-years fixed effect: Pearson 0.7306 +/- 0.0226; author 0.8016
+- Available-years average: Pearson 0.7742 +/- 0.0111; author 0.7661
+- All 40 runs completed without missing predictive-ability values.
+- Design audit: 118 test-labelled IDs retain their 2022 target in training.
+- Stable summary: `results/ripe5-reproduction.md`
+
+Next Step:
+
+- Reproduce ripening 95% and ripening duration.
+
+## 2026-11-29: ripening-95% four-mode reproduction
+
+Goal:
+
+- Run the missing ripening-95% averaged mode and archive all four modes.
+
+Results:
+
+- 2022 -> 2022: Pearson 0.6498 +/- 0.0220; author 0.6383
+- 2021 -> 2022: Pearson 0.3331 +/- 0.0488; author 0.3463
+- Three-year fixed effect: Pearson 0.6211 +/- 0.0228; author 0.7072
+- Three-year average: Pearson 0.6477 +/- 0.0180; author 0.6479
+- The averaged mode was the only missing run; it completed at 0.6477.
+- All 40 runs completed without missing predictive-ability values.
+- Design audit: 237 test-labelled IDs retain their 2022 target in training.
+- Stable summary: `results/ripe95-reproduction.md`
+
+Next Step:
+
+- Reproduce ripening duration.
+
+## 2026-11-29: ripening-duration four-mode reproduction
+
+Goal:
+
+- Reproduce the 5% -> 95% ripening duration trait and close the ripening timing group.
+
+Results:
+
+- 2022 -> 2022: Pearson 0.4343 +/- 0.0358; author 0.4513
+- 2021 -> 2022: Pearson 0.1902 +/- 0.1281; author 0.2662
+- Available-years fixed effect: Pearson 0.4336 +/- 0.0321; author one-repeat 0.59
+- Available-years average: Pearson 0.4504 +/- 0.0188; author one-repeat 0.46
+- All 40 runs completed without missing predictive-ability values.
+- Design audit: 62 test-labelled IDs retain their 2022 target in training.
+- The cross-year mode matches only 368 plants, so its repeat spread is the widest in the project.
+- Stable summary: `results/ripe-duration-reproduction.md`
+
+Conclusion:
+
+- The ripening timing group is complete: ripening 5%, 50%, 95%, and duration.
+- Every fixed-effect mode is lower than the author reference under an ID-safe split.
+- Next trait group: `ripe05toRipe50`, `ripe50toRipe95`, `bloom50ToRipe50`, `bloom95ToRipe05`.

@@ -2,7 +2,7 @@
 
 ## Reproduction Status
 
-Status: `paused`. Bloom timing and ripening 50% are complete. Ripening 95% is partially run and not yet audited or archived.
+Status: `reproducing`. The core fruit-quality group, fruit mass, plant height, the selected bloom group, and the full ripening-timing group are complete. The four interval traits between bloom and ripening remain.
 
 Three of four Brix experiments closely reproduce the paper. The corrected three-year fixed-effect experiment reproduces heritability but not predictive ability; an audit of the author's public split shows direct 2022-target leakage for 196 test-labelled plant IDs.
 
@@ -110,13 +110,17 @@ Bloom duration has weak cross-year predictability. The fixed-effect author refer
 - Bloom-50% provides a seventh confirmation that author test labels can retain 2022 targets, even though its corrected metric remains close.
 - Bloom-5% provides an eighth confirmation of the same split problem.
 - Bloom-95% and bloom duration extend the split audit to all selected bloom traits.
+- The ripening group extends the split audit to all selected ripening traits: 118 test IDs for ripening 5%, 237 for ripening 95%, and 62 for ripening duration.
+- Ripening 95% and ripening duration are the weakest traits so far, and both have cross-year results close to useless.
 
 ## Next Scope
 
 - The Brix prediction configurations are complete.
 - The core fruit-quality group is complete.
 - The selected bloom-timing group is complete.
-- Ripening timing is the remaining paper-trait group.
+- The ripening-timing group is complete.
+- Remaining paper traits: `ripe05toRipe50`, `ripe50toRipe95`, `bloom50ToRipe50`, and `bloom95ToRipe05`.
+- GWAS remains outside the current prediction-first scope and is decided separately.
 
 Ripening 50% reproduces three references closely; the fixed-effect result is lower under the ID-safe split.
 
@@ -126,4 +130,32 @@ Ripening 50% reproduces three references closely; the fixed-effect result is low
 | ripe50-gblup-002 | 0.6499 | 0.6516 | close |
 | ripe50-gblup-003 | 0.7405 | 0.7949 | lower under ID-safe split |
 | ripe50-gblup-004 | 0.7333 | 0.7365 | close |
+
+Ripening 5% reproduces three references closely; the fixed-effect result is lower under the ID-safe split.
+
+| Run | Reproduced Pearson | Author Reference | Status |
+|---|---:|---:|---|
+| ripe5-gblup-001 | 0.7312 | 0.7346 | close |
+| ripe5-gblup-002 | 0.6928 | 0.7062 | close |
+| ripe5-gblup-003 | 0.7306 | 0.8016 | lower under ID-safe split |
+| ripe5-gblup-004 | 0.7742 | 0.7661 | close |
+
+Ripening 95% reproduces three references closely; the fixed-effect result is lower under the ID-safe split.
+
+| Run | Reproduced Pearson | Author Reference | Status |
+|---|---:|---:|---|
+| ripe95-gblup-001 | 0.6498 | 0.6383 | close |
+| ripe95-gblup-002 | 0.3331 | 0.3463 | close |
+| ripe95-gblup-003 | 0.6211 | 0.7072 | lower under ID-safe split |
+| ripe95-gblup-004 | 0.6477 | 0.6479 | close |
+
+Ripening duration reproduces the within-year and averaged references. Cross-year prediction is weak in both runs, and the fixed-effect author reference exists only as a single repeat.
+
+| Run | Reproduced Pearson | Author Reference | Status |
+|---|---:|---:|---|
+| ripe-duration-gblup-001 | 0.4343 | 0.4513 | close |
+| ripe-duration-gblup-002 | 0.1902 | 0.2662 | not close |
+| ripe-duration-gblup-003 | 0.4336 | 0.59 (1 repeat) | lower under ID-safe split; limited reference |
+| ripe-duration-gblup-004 | 0.4504 | 0.46 (1 repeat) | close; limited reference |
+
 - Model improvements begin after the selected paper traits are reproduced.
