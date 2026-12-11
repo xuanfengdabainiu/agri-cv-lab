@@ -25,4 +25,7 @@
 - No final `metrics.csv` was produced for this run.
 - Created a resumable training script with per-epoch `progress.csv`, real-time `train.log`, and per-fold `last.pt` checkpoints.
 - Started `formal-002` in `D:\\science-data\\runs\\pcagp\\formal-002-5fold-e200`. The monitorable run reached Fold 1, epoch 43 during startup verification.
-- Next action: monitor `progress.csv` until all five folds finish, then record the aggregate metrics.
+- `formal-002` completed all five folds and generated `metrics.csv`. Mean best PCC was `0.6139` and mean best MSE was `0.01555`.
+- Fold best PCC values were 0.6447, 0.6213, 0.5628, 0.6108, and 0.6297.
+- The result is a successful local reproduction run under the adapted data path and fixed seed, but sample identity/order remains a documented limitation.
+- Next action: compare the baseline against the paper's reported table and run the planned ablation experiments.
