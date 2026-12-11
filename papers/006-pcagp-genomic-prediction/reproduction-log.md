@@ -30,3 +30,6 @@
 - The result is a successful local reproduction run under the adapted data path and fixed seed, but sample identity/order remains a documented limitation.
 - Next action: compare the baseline against the paper's reported table and run the planned ablation experiments.
 - Started ablation `formal-003`: removed the coordinate-attention block while keeping the parallel 3x3/5x5/7x7 convolutions, data split, seed, batch size, and 200 epochs unchanged. The run uses the resumable monitor and is currently at Fold 1, epoch 41.
+- `formal-003` completed all five folds. Mean best PCC was `0.6103` and mean best MSE was `0.01655`.
+- Fold best PCC values were 0.6446, 0.6032, 0.5566, 0.6096, and 0.6375.
+- Compared with the full PCAGP baseline, removing coordinate attention changed mean PCC from 0.6139 to 0.6103 in this run. This is a small difference and should be interpreted together with repeated seeds and the paper's exact protocol.
