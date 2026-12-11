@@ -5,3 +5,4 @@
 | setup-001 | 2026-12-11 | wheat2000 | testw | - | - | - | - | data-verified | 2000 x 33709 genotype matrix; no training yet |
 | smoke-001 | 2026-12-11 | wheat2000 | testw | - | 0 | - | - | passed | data/model forward test only; CUDA; no performance metric |
 | pilot-001 | 2026-12-11 | wheat2000 | testw | 5 | 2 | 0.4104 | 0.02635 | completed | process-validation pilot; not a formal paper result |
+| formal-001 | 2026-12-11 | wheat2000 | testw | 5 | 200 | - | - | running | official-style baseline; output on D drive |

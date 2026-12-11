@@ -17,10 +17,10 @@ from evaluate import metrics_sklearn
 from model import PCAGP
 
 
-EPOCHS = 2
-BATCH_SIZE = 32
-SEED = 2023
-RUN_DIR = r"D:\science-data\runs\pcagp\pilot-5fold-e2"
+EPOCHS = int(os.environ.get("PCAGP_EPOCHS", "2"))
+BATCH_SIZE = int(os.environ.get("PCAGP_BATCH_SIZE", "32"))
+SEED = int(os.environ.get("PCAGP_SEED", "2023"))
+RUN_DIR = os.environ.get("PCAGP_RUN_DIR", r"D:\science-data\runs\pcagp\pilot-5fold-e2")
 
 
 def set_seed(seed):
