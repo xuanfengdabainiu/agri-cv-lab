@@ -20,4 +20,7 @@
 - No formal full training was started. The pilot is a preparation and process-validation step, not a completed reproduction.
 - Started `formal-001`: five-fold cross-validation, batch size 32, 200 epochs per fold, seed 2023, CUDA enabled. Output directory: `D:\\science-data\\runs\\pcagp\\formal-5fold-e200`.
 - At log time, the training process was running and GPU memory usage was about 3.1 GB of 8.2 GB.
-- Next action: wait for completion, then record the final fold metrics and compare them with the paper.
+- The run was manually terminated by the user. Fold 1 and Fold 2 completed 200 epochs; Fold 3 reached epoch 155; Folds 4 and 5 did not start.
+- Partial best PCC values from the log were 0.6435 (Fold 1), 0.6200 (Fold 2), and 0.5594 (Fold 3). These are incomplete-run diagnostics and must not be reported as the formal five-fold result.
+- No final `metrics.csv` was produced for this run.
+- Next action: decide whether to resume/restart the formal baseline with incremental checkpoint and progress logging.
