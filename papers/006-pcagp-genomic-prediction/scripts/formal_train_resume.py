@@ -11,17 +11,20 @@ from torch.utils.data import DataLoader, TensorDataset
 
 PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE_DIR = os.path.join(PROJECT_DIR, "source")
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, SOURCE_DIR)
+sys.path.insert(0, SCRIPT_DIR)
 
 from data_loader import load_data, snp_to_matrix
 from evaluate import metrics_sklearn
-from model import PCAGP
+from ablation_models import build_model
 
 
 EPOCHS = int(os.environ.get("PCAGP_EPOCHS", "200"))
 BATCH_SIZE = int(os.environ.get("PCAGP_BATCH_SIZE", "32"))
 SEED = int(os.environ.get("PCAGP_SEED", "2023"))
 RUN_DIR = os.environ.get("PCAGP_RUN_DIR", r"D:\science-data\runs\pcagp\formal-002-5fold-e200")
+MODEL_VARIANT = os.environ.get("PCAGP_VARIANT", "pcagp")
 CHECKPOINT_DIR = os.path.join(RUN_DIR, "checkpoints")
 PROGRESS_FILE = os.path.join(RUN_DIR, "progress.csv")
 FOLD_RESULTS_FILE = os.path.join(RUN_DIR, "fold-results.csv")
@@ -80,7 +83,7 @@ def main():
             shuffle=True,
             num_workers=0,
         )
-        model = PCAGP(x_train.shape[2], x_train.shape[3]).to(device)
+        model = build_model(MODEL_VARIANT, x_train.shape[2], x_train.shape[3]).to(device)
         optimizer = torch.optim.Adam(model.parameters(), lr=0.0001, weight_decay=1e-4)
         checkpoint_path = os.path.join(CHECKPOINT_DIR, f"fold{fold}-last.pt")
         best_path = os.path.join(CHECKPOINT_DIR, f"fold{fold}-best.pt")

@@ -29,3 +29,4 @@
 - Fold best PCC values were 0.6447, 0.6213, 0.5628, 0.6108, and 0.6297.
 - The result is a successful local reproduction run under the adapted data path and fixed seed, but sample identity/order remains a documented limitation.
 - Next action: compare the baseline against the paper's reported table and run the planned ablation experiments.
+- Started ablation `formal-003`: removed the coordinate-attention block while keeping the parallel 3x3/5x5/7x7 convolutions, data split, seed, batch size, and 200 epochs unchanged. The run uses the resumable monitor and is currently at Fold 1, epoch 41.
