@@ -14,5 +14,8 @@
 - Updated the local loader to use `PCAGP_DATA_DIR` and `PCAGP_TRAIT` instead of the author's absolute Windows path.
 - Created the dedicated environment at `D:\\conda_envs\\pcagp-repro` by cloning the existing PyTorch environment and adding scikit-learn.
 - Smoke test passed: genotype `(2000, 33709)`, phenotype `(2000, 1)`, matrix `(2, 1, 184, 184)`, model output `(2, 1)`, CUDA available.
-- No model training was started. This is a preparation and smoke-test step, not a completed reproduction.
-- Next action: run a short five-fold pilot before the full 200-epoch reproduction.
+- Ran `pilot-001`: five-fold cross-validation, batch size 32, two epochs per fold, CUDA enabled.
+- Pilot completed successfully. Mean best PCC was `0.4104` and mean best MSE was `0.02635`.
+- Pilot metrics are process-validation results only and are not claimed as the paper's formal reproduction result.
+- No formal full training was started. The pilot is a preparation and process-validation step, not a completed reproduction.
+- Next action: run the official-style 200-epoch five-fold baseline after reviewing the pilot outputs.
