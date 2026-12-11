@@ -23,4 +23,6 @@
 - The run was manually terminated by the user. Fold 1 and Fold 2 completed 200 epochs; Fold 3 reached epoch 155; Folds 4 and 5 did not start.
 - Partial best PCC values from the log were 0.6435 (Fold 1), 0.6200 (Fold 2), and 0.5594 (Fold 3). These are incomplete-run diagnostics and must not be reported as the formal five-fold result.
 - No final `metrics.csv` was produced for this run.
-- Next action: decide whether to resume/restart the formal baseline with incremental checkpoint and progress logging.
+- Created a resumable training script with per-epoch `progress.csv`, real-time `train.log`, and per-fold `last.pt` checkpoints.
+- Started `formal-002` in `D:\\science-data\\runs\\pcagp\\formal-002-5fold-e200`. The monitorable run reached Fold 1, epoch 43 during startup verification.
+- Next action: monitor `progress.csv` until all five folds finish, then record the aggregate metrics.
