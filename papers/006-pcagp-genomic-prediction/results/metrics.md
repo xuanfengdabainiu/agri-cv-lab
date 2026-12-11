@@ -1,0 +1,6 @@
+# Metrics
+
+| Run | Date | Dataset | Trait | Folds | Epochs | PCC | MSE | Status | Notes |
+|---|---|---|---|---:|---:|---:|---:|---|---|
+| setup-001 | 2026-12-11 | wheat2000 | testw | - | - | - | - | data-verified | 2000 x 33709 genotype matrix; no training yet |
+| smoke-001 | 2026-12-11 | wheat2000 | testw | - | 0 | - | - | passed | data/model forward test only; CUDA; no performance metric |
