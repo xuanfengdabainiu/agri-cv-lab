@@ -23,3 +23,5 @@ Verified candidate source:
 - Matching model geometry: 33,709 features -> 184 x 184 padded matrix -> 46 x 46 after 4x pooling
 
 This is a third-party mirror, not the official PCAGP repository. The shape and model geometry are consistent with the official `wheat2000` example. Row identity cannot be independently proven from the files because neither file contains sample IDs; this will be recorded as a reproducibility limitation.
+
+Additional phenotype table: `D:/science-data/datasets/pcagp/wheat2000_phon.csv`, from the same third-party repository ([source](https://huggingface.co/datasets/Mahahasuper/Deep_GS_datas/blob/main/wheat2000_phon.csv)). SHA256 `9af6dec8056e3429249c4033591a734425203163b15aa8190aca834f6f540b6b`; 2000 rows, six traits. Its `testw` column matches all 2000 upstream phenotype values in order. This supports data provenance but does not independently establish the genotype row order.

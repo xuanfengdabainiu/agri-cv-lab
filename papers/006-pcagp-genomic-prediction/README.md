@@ -8,7 +8,8 @@ This project records the reproduction of PCAGP: A Parallel Convolution Attention
 - Matching genotype and phenotype files are available under `D:\\science-data\\datasets\\pcagp`.
 - Dedicated environment path: `D:\\conda_envs\\pcagp-repro`.
 - Data/model smoke test passed on CUDA.
-- No formal experiment has been claimed yet.
+- Completed local TW baseline and four ablations; exact paper reproduction remains unconfirmed.
+- [Paper protocol audit](results/paper-protocol-audit.md) documents paper/code differences, data checks, and 150-epoch retrospective comparison.
 
 ## Reproduction target
 

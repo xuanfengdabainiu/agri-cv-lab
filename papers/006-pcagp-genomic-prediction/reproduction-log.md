@@ -64,3 +64,10 @@
 - Fold best PCC: 0.6406, 0.6253, 0.5610, 0.5929, 0.6430. Mean PCC: 0.61256; mean MSE at best PCC: 0.01527.
 - All four planned local ablations for TW are now complete. Full PCAGP has the highest mean PCC, but single 5x5 and 7x7 are within 0.0014; single 3x3 has the lowest MSE. No statistical significance is established.
 - Next: review the paper protocol and data correspondence, then use independent validation for epoch selection and repeated seeds before stronger conclusions.
+
+## 2026-12-19 - Paper protocol audit
+
+- Compared paper methods and Table 9 against upstream commit `e4997a9` and local training/model code. Found epoch/LR and CA batch-normalization discrepancies, unspecified exact ablation designs, and a parameter-count discrepancy.
+- Verified genotype and phenotype checksums; downloaded the six-trait candidate table to the D drive and compared the `testw` column row by row using PowerShell `Import-Csv`: all 2000 values match. Genotype row identity remains unverified.
+- Recomputed each run's best PCC and corresponding MSE using only epochs 1-150 from existing `progress.csv` records. No new training; results and limitations are in `results/paper-protocol-audit.md`.
+- Next: controlled paper-setting reruns at 150 epochs and LR 0.00009; then isolate BN and improve evaluation design.
