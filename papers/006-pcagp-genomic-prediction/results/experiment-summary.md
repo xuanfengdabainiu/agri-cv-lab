@@ -49,3 +49,15 @@ The PCC gap increased from 0.00357 to 0.02810, near the paper's 0.0263 gap. Abso
 At 200 epochs, lowering LR changes PCC by less than 0.001 for either model. At LR 0.00009, the separate 200-epoch runs exceed the 150-epoch runs by 0.00640 (full) and 0.03073 (no-CA). This suggests epoch budget may be more consequential for the observed no-CA score, but separate training runs have stochastic variation even at the same seed. The 150-epoch values at LR 0.0001 are retrospective prefixes, not independent runs. The new runs took 2582.1 seconds total, with MSE 0.014613 (full) and 0.015159 (no-CA). Raw outputs remain in `D:/science-data/runs/pcagp/formal-009-pcagp-e200-lr9e5` and `D:/science-data/runs/pcagp/formal-010-no-ca-e200-lr9e5`.
 
 Within the same new training trajectories, the first 150 epochs yield PCC 0.611097 (full) and 0.603642 (no-CA), improving by only 0.002154 and 0.005836, respectively, by epoch 200. These differ from the separate 150-epoch reruns, especially no-CA (0.578750), showing substantial run-to-run variation. Therefore the apparent 0.03073 gain cannot be attributed to training duration alone.
+
+## Training seed repeat at paper hyperparameters
+
+Both repeats use 150 epochs, LR 0.00009, batch 32, and the identical five-fold split seed 2023.
+
+| Training seed | Full PCC | No-CA PCC | PCC gap | Full MSE | No-CA MSE |
+|---:|---:|---:|---:|---:|---:|
+| 2023 | 0.606849 | 0.578750 | 0.028099 | 0.016103 | 0.015776 |
+| 42 | 0.604834 | 0.595890 | 0.008944 | 0.014277 | 0.014740 |
+| Two-seed mean | 0.605842 | 0.587320 | 0.018521 | 0.015190 | 0.015258 |
+
+The full model leads in mean PCC at both seeds, although the gap varies considerably. At seed 42, full PCAGP leads in only folds 2 and 4; the remaining three favor no-CA. Two seeds and held-out-fold epoch selection are insufficient to establish a robust superiority claim. Outputs: `D:/science-data/runs/pcagp/formal-011-paper-pcagp-seed42` and `D:/science-data/runs/pcagp/formal-012-paper-no-ca-seed42`.
