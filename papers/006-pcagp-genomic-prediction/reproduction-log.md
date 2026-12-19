@@ -49,3 +49,7 @@
 - Retained coordinate attention and the same 48 output channels as the single 3x3 variant. Only the convolution kernel size changes.
 - Output directory: `D:/science-data/runs/pcagp/formal-005-single5-e200`. PID 182956. Per-epoch progress, logs, and checkpoints are saved locally.
 - Next: confirm completion and compare metrics before running the single 7x7 variant.
+- `formal-005` completed all five folds in 1374.2 seconds. Verified 1,000 epoch records, final `metrics.csv`, `TRAINING_COMPLETE`, and empty stderr.
+- Fold best PCC: 0.6340, 0.6227, 0.5564, 0.6113, 0.6396. Mean PCC: 0.61281; mean MSE at best PCC: 0.01544.
+- Full PCAGP exceeds the single 5x5 variant by approximately 0.00108 in PCC. The single 5x5 variant has slightly lower MSE. This single-seed comparison does not establish statistical significance.
+- Next: run the single 7x7 ablation with identical settings.

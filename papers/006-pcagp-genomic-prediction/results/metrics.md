@@ -9,4 +9,4 @@
 | formal-002 | 2026-12-11 | wheat2000 | testw | 5 | 200 | 0.6139 | 0.01555 | completed | resumable five-fold baseline; mean of fold best metrics |
 | formal-003 | 2026-12-11 | wheat2000 | testw | 5 | 200 | 0.6103 | 0.01655 | completed | ablation: parallel convolution without coordinate attention |
 | formal-004 | 2026-12-19 | wheat2000 | testw | 5 | 200 | 0.6010 | 0.01466 | completed | single 3x3 convolution with coordinate attention; MSE at best PCC |
-| formal-005 | 2026-12-19 | wheat2000 | testw | 5 | 200 | - | - | running | single 5x5 convolution with coordinate attention |
+| formal-005 | 2026-12-19 | wheat2000 | testw | 5 | 200 | 0.6128 | 0.01544 | completed | single 5x5 convolution with coordinate attention; MSE at best PCC |
