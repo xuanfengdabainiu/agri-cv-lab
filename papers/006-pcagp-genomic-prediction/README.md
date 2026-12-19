@@ -10,6 +10,7 @@ This project records the reproduction of PCAGP: A Parallel Convolution Attention
 - Data/model smoke test passed on CUDA.
 - Completed local TW baseline and four ablations; exact paper reproduction remains unconfirmed.
 - [Paper protocol audit](results/paper-protocol-audit.md) documents paper/code differences, data checks, and 150-epoch retrospective comparison.
+- [Stage summary (Chinese)](results/stage-summary.md) consolidates completed experiments, findings, limitations, and next steps.
 
 ## Reproduction target
 

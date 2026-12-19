@@ -106,3 +106,7 @@
 - `formal-012` completed all 750 epochs in 892.1 seconds, mean best PCC 0.595890 and MSE 0.0147396. Verified final metrics, 150 rows per fold, completion marker and empty stderr.
 - Compared seed 42 with seed 2023 at fixed split seed 2023 and paper hyperparameters. PCC advantage of full PCAGP: 0.008944 at seed 42 versus 0.028099 at seed 2023. Full model is higher on the mean in both repeats, but gain varies substantially; two seeds are insufficient for significance claims.
 - Next: repeat further under a proper nested validation protocol, or establish a traditional regression baseline.
+
+## 2026-12-19 - Stage summary
+
+- Reviewed the 11 completed formal runs, excluding the interrupted run and pilot. Consolidated model ablations, training settings, seed comparisons, limitations, and next steps into `results/stage-summary.md` in Chinese; linked it in the project README. No new training was performed.
