@@ -1,6 +1,6 @@
 # Experiment Summary
 
-The matching genotype matrix has been downloaded and verified by checksum, shape, and model geometry. No training result is available yet. The remaining data limitation is that sample identity/order cannot be independently proven because the public CSV files do not contain sample IDs.
+The candidate genotype matrix has been downloaded and verified by checksum, shape, and model geometry. The remaining data limitation is that sample identity/order cannot be independently proven because the public CSV files do not contain sample IDs.
 
 The first five-fold pilot completed successfully with two epochs per fold. The mean best PCC was 0.4104 and the mean best MSE was 0.02635. This confirms that the training loop, GPU path, cross-validation, and metric export work; it is not sufficient to compare with the paper's reported results.
 
@@ -9,3 +9,5 @@ The first formal baseline attempt was manually stopped. It completed Fold 1 and 
 The resumable formal baseline completed all five folds at 200 epochs per fold. The mean best PCC was 0.6139 and the mean best MSE was 0.01555. Fold best PCC values ranged from 0.5628 to 0.6447. The aggregate result is available at `D:\\science-data\\runs\\pcagp\\formal-002-5fold-e200\\metrics.csv`.
 
 The first ablation removed coordinate attention and retained the three parallel convolution branches. It completed all five folds with mean best PCC 0.6103 and mean best MSE 0.01655. The result is available at `D:\\science-data\\runs\\pcagp\\formal-003-no-ca-e200\\metrics.csv`. In this single-seed run, the attention module provided only a small average PCC difference of 0.0036.
+
+The single 3x3 convolution ablation retained coordinate attention and completed all five folds with mean best PCC 0.6010 and MSE 0.01466 at the selected epochs. Relative to full PCAGP, PCC decreased by 0.01293, while MSE decreased by 0.000886. Neither model dominates both metrics. These are single-seed results with held-out-fold epoch selection, not independent test estimates. The raw results and checkpoints remain under `D:/science-data/runs/pcagp/formal-004-single3-e200`.

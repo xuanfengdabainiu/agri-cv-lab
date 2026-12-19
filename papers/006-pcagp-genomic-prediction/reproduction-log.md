@@ -34,3 +34,11 @@
 - Fold best PCC values were 0.6446, 0.6032, 0.5566, 0.6096, and 0.6375.
 - Compared with the full PCAGP baseline, removing coordinate attention changed mean PCC from 0.6139 to 0.6103 in this run. This is a small difference and should be interpreted together with repeated seeds and the paper's exact protocol.
 - Started ablation `formal-004`: retained coordinate attention but replaced the three parallel branches with a single `3x3` convolution branch. Output directory: `D:\\science-data\\runs\\pcagp\\formal-004-single3-e200`.
+
+## 2026-12-19 - Single 3x3 ablation completed
+
+- `formal-004` completed all five folds of 200 epochs in 1250.7 seconds, with batch size 32 and seed 2023, using `pcagp-repro` and `PCAGP_VARIANT=single_3` in `scripts/formal_train_resume.py`.
+- Verified 1,000 progress rows, final `metrics.csv`, and the `TRAINING_COMPLETE` log marker. The stderr log is empty.
+- Fold best PCC: 0.6270, 0.6215, 0.5494, 0.5879, 0.6190. Mean PCC: 0.60096; mean MSE at best PCC: 0.01466.
+- Full PCAGP had higher PCC (0.61389), but the single-kernel model had lower MSE (0.01466 versus 0.01555). The held-out folds also serve for epoch selection, so these are not independent test estimates.
+- Next: evaluate single 5x5 and 7x7 variants under the same settings.
