@@ -13,3 +13,17 @@ The first ablation removed coordinate attention and retained the three parallel 
 The single 3x3 convolution ablation retained coordinate attention and completed all five folds with mean best PCC 0.6010 and MSE 0.01466 at the selected epochs. Relative to full PCAGP, PCC decreased by 0.01293, while MSE decreased by 0.000886. Neither model dominates both metrics. These are single-seed results with held-out-fold epoch selection, not independent test estimates. The raw results and checkpoints remain under `D:/science-data/runs/pcagp/formal-004-single3-e200`.
 
 The single 5x5 convolution ablation retained coordinate attention and completed all five folds with mean best PCC 0.6128 and MSE 0.01544 at the selected epochs. Full PCAGP has only a 0.00108 PCC advantage, while the single 5x5 variant has slightly lower MSE. Repeated seeds and independent test evaluation would be needed to establish a reliable benefit. Raw results and checkpoints remain under `D:/science-data/runs/pcagp/formal-005-single5-e200`.
+
+The single 7x7 convolution ablation completed all five folds with mean best PCC 0.6126 and MSE 0.01527. Raw results and checkpoints remain under `D:/science-data/runs/pcagp/formal-006-single7-e200`.
+
+## Completed TW ablation comparison
+
+| Model | Mean best PCC | Mean MSE at best PCC |
+|---|---:|---:|
+| Full PCAGP | 0.6139 | 0.01555 |
+| Parallel convolution without CA | 0.6103 | 0.01655 |
+| Single 3x3 with CA | 0.6010 | 0.01466 |
+| Single 5x5 with CA | 0.6128 | 0.01544 |
+| Single 7x7 with CA | 0.6126 | 0.01527 |
+
+Full PCAGP ranks first by PCC, but its advantage over single 5x5 and 7x7 is very small. Single 3x3 ranks first by MSE. This comparison concerns only wheat test weight, one seed, and local model variants. Held-out folds were used for epoch selection and sample alignment cannot be independently verified, so this is not evidence of statistically significant improvement or full reproduction of the paper.

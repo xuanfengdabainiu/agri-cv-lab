@@ -60,3 +60,7 @@
 - Retained coordinate attention and 48 output channels; only the convolution kernel size differs from the other single-kernel variants.
 - Output: `D:/science-data/runs/pcagp/formal-006-single7-e200`. PID 165104. Progress, logs, and checkpoints remain on the D drive.
 - Next: verify completion and summarize all local ablations for TW.
+- `formal-006` completed all five folds in 1452.8 seconds. Verified 1,000 epoch records, final `metrics.csv`, `TRAINING_COMPLETE` and empty stderr.
+- Fold best PCC: 0.6406, 0.6253, 0.5610, 0.5929, 0.6430. Mean PCC: 0.61256; mean MSE at best PCC: 0.01527.
+- All four planned local ablations for TW are now complete. Full PCAGP has the highest mean PCC, but single 5x5 and 7x7 are within 0.0014; single 3x3 has the lowest MSE. No statistical significance is established.
+- Next: review the paper protocol and data correspondence, then use independent validation for epoch selection and repeated seeds before stronger conclusions.
