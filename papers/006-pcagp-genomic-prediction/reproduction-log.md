@@ -118,3 +118,10 @@
 - All folds selected alpha 0.1; mean PCC 0.618786, mean MSE 0.012731 (scaled by each outer-training target range squared), raw MSE 0.618311. Elapsed 25.15 seconds. Verified all 2000 row indices have exactly one held-out prediction; 30 tuning rows.
 - Raw outputs and predictions are in the run directory. This is a stricter evaluation than the prior PCAGP held-out-fold selection; normalized MSE scale also differs. PCC is descriptively comparable on identical folds but does not establish a fair superiority test.
 - Next: evaluate PCAGP with independent inner validation and train-only scaling on identical outer folds; compare with ridge.
+
+## 2026-12-19 - Independent PCAGP evaluation
+
+- Added `scripts/pcagp_independent_test.py`. Same five outer folds as ridge, seed 2023; within each outer training fold, 1280 samples train and 320 validate. Select the epoch by inner validation PCC, refit on all 1600 outer-training samples, evaluate 400 outer-test samples once. Scaling fitted only on the relevant training samples, MSE uses outer-training target range as in ridge. Unlike ridge's inner three-fold tuning, PCAGP uses one inner holdout to limit compute.
+- Smoke run `strict-smoke-001` completed all five folds with one epoch for selection and refit; CPU/GPU pipeline and final prediction export worked. Not a formal result.
+- Started `strict-pcagp-001` using `pcagp-repro`, `--epochs 150`, LR 0.00009, batch 32, seed 2023. PID 196060; run output `D:/science-data/runs/pcagp/strict-pcagp-001` and adjacent log files. Per-epoch progress and completed-fold model checkpoints saved; no mid-fold resume in this script.
+- Next: verify completed outer predictions and compare with ridge under the independent evaluation protocol.
