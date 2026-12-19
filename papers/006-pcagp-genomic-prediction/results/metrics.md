@@ -19,4 +19,4 @@
 | formal-012 | 2026-12-19 | wheat2000 | testw | 5 | 150 | 0.5959 | 0.01474 | completed | no CA; LR 0.00009; training seed 42, split seed 2023 |
 | ridge-001 | 2026-12-19 | wheat2000 | testw | 5 | - | 0.6188 | 0.01273 | completed | linear ridge, inner 3-fold tuning; outer-training target range for MSE |
 | strict-smoke-001 | 2026-12-19 | wheat2000 | testw | 5 | 1 | - | - | passed | independent evaluation pipeline check only |
-| strict-pcagp-001 | 2026-12-19 | wheat2000 | testw | 5 | 150 | - | - | running | inner holdout epoch selection; refit then outer test |
+| strict-pcagp-001 | 2026-12-19 | wheat2000 | testw | 5 | 150 | 0.6069 | 0.01516 | completed | inner holdout selection (max 150); refit selected epochs; independent outer test |

@@ -125,3 +125,6 @@
 - Smoke run `strict-smoke-001` completed all five folds with one epoch for selection and refit; CPU/GPU pipeline and final prediction export worked. Not a formal result.
 - Started `strict-pcagp-001` using `pcagp-repro`, `--epochs 150`, LR 0.00009, batch 32, seed 2023. PID 196060; run output `D:/science-data/runs/pcagp/strict-pcagp-001` and adjacent log files. Per-epoch progress and completed-fold model checkpoints saved; no mid-fold resume in this script.
 - Next: verify completed outer predictions and compare with ridge under the independent evaluation protocol.
+- `strict-pcagp-001` completed all five folds, selected epochs 50, 89, 82, 73, 140; elapsed 1855.22 seconds. Mean test PCC 0.606938, normalized MSE 0.0151605, raw MSE 0.736751. Empty stderr; verified 2000 unique predictions and zero outer-fold assignment mismatches against ridge.
+- Ridge PCC 0.618786 and MSE 0.0127306 are better on all five matched folds (both metrics). Both approaches used training-only selection and scaling; inner selection procedures differ (three-fold ridge versus single-holdout PCAGP). This is one trait and one outer split, not universal superiority.
+- Next: test another traditional nonlinear baseline or repeat independent evaluation on other traits after data correspondence checks.

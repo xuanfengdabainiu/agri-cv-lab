@@ -65,3 +65,16 @@ The full model leads in mean PCC at both seeds, although the gap varies consider
 ## Traditional ridge baseline
 
 Ridge regression using the same five outer folds (seed 2023) and inner three-fold regularization selection achieved PCC 0.618786, MSE 0.012731 using outer-training target range, and raw MSE 0.618311 in 25.15 seconds on CPU. All five folds selected alpha 0.1 on the marker-count-normalized linear kernel. Full PCAGP formal-002 achieved PCC 0.613890 in 1379.4 seconds on GPU. Ridge has slightly higher observed PCC, but prior PCAGP selected epochs on the outer fold and used global scaling; MSE and timing are not directly controlled comparisons. A strict matched evaluation is required before drawing conclusions about superiority. See `D:/science-data/runs/pcagp/ridge-001-nested` for predictions and tuning results.
+
+## Independent outer-test comparison
+
+| Fold | Ridge PCC | PCAGP PCC | Ridge MSE | PCAGP MSE |
+|---:|---:|---:|---:|---:|
+| 1 | 0.6427 | 0.6388 | 0.01292 | 0.01484 |
+| 2 | 0.6337 | 0.6188 | 0.01236 | 0.01514 |
+| 3 | 0.5626 | 0.5476 | 0.01437 | 0.01856 |
+| 4 | 0.6114 | 0.5979 | 0.01300 | 0.01510 |
+| 5 | 0.6435 | 0.6316 | 0.01100 | 0.01216 |
+| Mean | 0.6188 | 0.6069 | 0.01273 | 0.01516 |
+
+Ridge outperforms PCAGP on both metrics in all five matched outer folds. PCAGP selected epochs on a 20% internal validation subset and refit on all outer-training samples before testing; ridge used internal three-fold tuning. Both used outer-training target ranges for MSE. Raw MSE: ridge 0.618311 versus PCAGP 0.736751. Runtime: 25.15 seconds CPU versus 1855.22 seconds GPU, including selection. This supports a strong linear baseline for this specific TW dataset and split, not a general claim that deep learning is inferior. Verified 2000 unique predictions and identical fold assignments. PCAGP output: `D:/science-data/runs/pcagp/strict-pcagp-001`.
