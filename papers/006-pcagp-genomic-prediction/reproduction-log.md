@@ -110,3 +110,11 @@
 ## 2026-12-19 - Stage summary
 
 - Reviewed the 11 completed formal runs, excluding the interrupted run and pilot. Consolidated model ablations, training settings, seed comparisons, limitations, and next steps into `results/stage-summary.md` in Chinese; linked it in the project README. No new training was performed.
+
+## 2026-12-19 - Ridge baseline
+
+- Ran `scripts/ridge_baseline.py --data-dir D:/science-data/datasets/pcagp --run-dir D:/science-data/runs/pcagp/ridge-001-nested` using `pcagp-repro` on CPU with four BLAS threads. Verified linear-kernel solution against scikit-learn Ridge on synthetic data before running.
+- Same TW data and outer five-fold split seed 2023 as PCAGP; three inner folds select regularization by raw MSE over six candidate alphas. No outer labels used for fitting or selection. Centering uses training samples only. Linear kernel scaled by marker count, so alpha 0.1 corresponds to primal alpha 3370.9.
+- All folds selected alpha 0.1; mean PCC 0.618786, mean MSE 0.012731 (scaled by each outer-training target range squared), raw MSE 0.618311. Elapsed 25.15 seconds. Verified all 2000 row indices have exactly one held-out prediction; 30 tuning rows.
+- Raw outputs and predictions are in the run directory. This is a stricter evaluation than the prior PCAGP held-out-fold selection; normalized MSE scale also differs. PCC is descriptively comparable on identical folds but does not establish a fair superiority test.
+- Next: evaluate PCAGP with independent inner validation and train-only scaling on identical outer folds; compare with ridge.

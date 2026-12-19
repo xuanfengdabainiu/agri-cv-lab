@@ -61,3 +61,7 @@ Both repeats use 150 epochs, LR 0.00009, batch 32, and the identical five-fold s
 | Two-seed mean | 0.605842 | 0.587320 | 0.018521 | 0.015190 | 0.015258 |
 
 The full model leads in mean PCC at both seeds, although the gap varies considerably. At seed 42, full PCAGP leads in only folds 2 and 4; the remaining three favor no-CA. Two seeds and held-out-fold epoch selection are insufficient to establish a robust superiority claim. Outputs: `D:/science-data/runs/pcagp/formal-011-paper-pcagp-seed42` and `D:/science-data/runs/pcagp/formal-012-paper-no-ca-seed42`.
+
+## Traditional ridge baseline
+
+Ridge regression using the same five outer folds (seed 2023) and inner three-fold regularization selection achieved PCC 0.618786, MSE 0.012731 using outer-training target range, and raw MSE 0.618311 in 25.15 seconds on CPU. All five folds selected alpha 0.1 on the marker-count-normalized linear kernel. Full PCAGP formal-002 achieved PCC 0.613890 in 1379.4 seconds on GPU. Ridge has slightly higher observed PCC, but prior PCAGP selected epochs on the outer fold and used global scaling; MSE and timing are not directly controlled comparisons. A strict matched evaluation is required before drawing conclusions about superiority. See `D:/science-data/runs/pcagp/ridge-001-nested` for predictions and tuning results.
