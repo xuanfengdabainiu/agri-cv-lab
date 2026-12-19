@@ -78,3 +78,8 @@
 - Started `formal-007` (full PCAGP) with 150 epochs per fold, LR 0.00009, batch 32, seed 2023, five folds, trait `testw`, environment `D:/conda_envs/pcagp-repro`. PID 169244; output `D:/science-data/runs/pcagp/formal-007-paper-pcagp-e150`.
 - The model, data, and evaluation protocol remain unchanged; this tests the joint change in epoch budget and learning rate, not BN or strict independent evaluation.
 - Planned next run: no-CA with identical settings, after the full model finishes.
+- `formal-007` completed 750 epochs across all five folds in 1079.8 seconds. Verified final metrics and empty stderr. Mean best PCC 0.606849, corresponding mean MSE 0.0161033.
+- Started `formal-008` (no-CA) with the same settings, except `PCAGP_VARIANT=no_ca`. PID 198084, output `D:/science-data/runs/pcagp/formal-008-paper-no-ca-e150`.
+- `formal-008` completed 750 epochs across five folds in 1026.3 seconds. Verified final metrics, 150 rows per fold, `TRAINING_COMPLETE`, and empty stderr. Mean best PCC 0.578750, corresponding mean MSE 0.0157764.
+- Full-minus-no-CA PCC gap: 0.02810 (paper TW: 0.0263; previous local 200-epoch runs: 0.00357). MSE is slightly higher for the full model in the new runs. The joint epoch/LR change is not an isolated causal explanation; seed sensitivity and evaluation limitations remain.
+- Next: repeat across seeds with independent epoch-selection validation, or isolate the effect of BN separately.

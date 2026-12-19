@@ -46,3 +46,7 @@ The full-minus-no-CA PCC gap grows from 0.00357 to 0.01435 when restricted to 15
 1. Run full PCAGP and no-CA at 150 epochs and learning rate 0.00009, keeping other local settings fixed. Keep the existing results unchanged.
 2. Separately test the effect of enabling BN and repeat with several seeds. Do not combine simultaneous changes when attributing differences.
 3. For stronger generalization claims, fit scaling on training data and select epochs on an inner validation split, reserving outer folds exclusively for evaluation. The current protocol can overestimate performance; the size of this bias is unknown.
+
+## Follow-up completed
+
+The controlled reruns at 150 epochs and LR 0.00009 completed: full PCC 0.606849 (MSE 0.016103), no-CA PCC 0.578750 (MSE 0.015776). The PCC difference of 0.02810 is near the paper TW difference of 0.0263, but both absolute scores remain below the paper. These are jointly changed hyperparameters, not isolated effects. See `experiment-summary.md` for comparison.

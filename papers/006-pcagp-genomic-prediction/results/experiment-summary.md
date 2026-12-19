@@ -27,3 +27,12 @@ The single 7x7 convolution ablation completed all five folds with mean best PCC 
 | Single 7x7 with CA | 0.6126 | 0.01527 |
 
 Full PCAGP ranks first by PCC, but its advantage over single 5x5 and 7x7 is very small. Single 3x3 ranks first by MSE. This comparison concerns only wheat test weight, one seed, and local model variants. Held-out folds were used for epoch selection and sample alignment cannot be independently verified, so this is not evidence of statistically significant improvement or full reproduction of the paper.
+
+## Paper-setting controlled reruns
+
+| Model | Paper TW PCC | Local 200 epochs, LR 0.0001 | Local 150 epochs, LR 0.00009 | New MSE |
+|---|---:|---:|---:|---:|
+| Full PCAGP | 0.6271 | 0.613890 | 0.606849 | 0.016103 |
+| Parallel without CA | 0.6008 | 0.610321 | 0.578750 | 0.015776 |
+
+The PCC gap increased from 0.00357 to 0.02810, near the paper's 0.0263 gap. Absolute PCC remains lower than the paper for both variants, and MSE is slightly higher for the full model. Both runs completed 750 epochs each, totaling 2106.1 seconds. Changes in epoch budget and learning rate were made jointly, so neither can be identified as the sole cause. BN remains unchanged from public code, and the one-seed, held-out-fold selection and data provenance limitations remain. Outputs are in `D:/science-data/runs/pcagp/formal-007-paper-pcagp-e150` and `D:/science-data/runs/pcagp/formal-008-paper-no-ca-e150`.
