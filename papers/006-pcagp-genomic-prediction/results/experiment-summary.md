@@ -36,3 +36,16 @@ Full PCAGP ranks first by PCC, but its advantage over single 5x5 and 7x7 is very
 | Parallel without CA | 0.6008 | 0.610321 | 0.578750 | 0.015776 |
 
 The PCC gap increased from 0.00357 to 0.02810, near the paper's 0.0263 gap. Absolute PCC remains lower than the paper for both variants, and MSE is slightly higher for the full model. Both runs completed 750 epochs each, totaling 2106.1 seconds. Changes in epoch budget and learning rate were made jointly, so neither can be identified as the sole cause. BN remains unchanged from public code, and the one-seed, held-out-fold selection and data provenance limitations remain. Outputs are in `D:/science-data/runs/pcagp/formal-007-paper-pcagp-e150` and `D:/science-data/runs/pcagp/formal-008-paper-no-ca-e150`.
+
+## Epoch budget and learning-rate comparison
+
+| Epochs | LR | Full PCC | No-CA PCC | PCC gap | Source |
+|---:|---:|---:|---:|---:|---|
+| 200 | 0.0001 | 0.613890 | 0.610321 | 0.003569 | formal-002/003 |
+| 150 | 0.0001 | 0.612744 | 0.598397 | 0.014347 | first 150 epochs of formal-002/003 |
+| 200 | 0.00009 | 0.613252 | 0.609479 | 0.003773 | formal-009/010 |
+| 150 | 0.00009 | 0.606849 | 0.578750 | 0.028099 | formal-007/008 |
+
+At 200 epochs, lowering LR changes PCC by less than 0.001 for either model. At LR 0.00009, the separate 200-epoch runs exceed the 150-epoch runs by 0.00640 (full) and 0.03073 (no-CA). This suggests epoch budget may be more consequential for the observed no-CA score, but separate training runs have stochastic variation even at the same seed. The 150-epoch values at LR 0.0001 are retrospective prefixes, not independent runs. The new runs took 2582.1 seconds total, with MSE 0.014613 (full) and 0.015159 (no-CA). Raw outputs remain in `D:/science-data/runs/pcagp/formal-009-pcagp-e200-lr9e5` and `D:/science-data/runs/pcagp/formal-010-no-ca-e200-lr9e5`.
+
+Within the same new training trajectories, the first 150 epochs yield PCC 0.611097 (full) and 0.603642 (no-CA), improving by only 0.002154 and 0.005836, respectively, by epoch 200. These differ from the separate 150-epoch reruns, especially no-CA (0.578750), showing substantial run-to-run variation. Therefore the apparent 0.03073 gain cannot be attributed to training duration alone.

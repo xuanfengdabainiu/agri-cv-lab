@@ -13,3 +13,5 @@
 | formal-006 | 2026-12-19 | wheat2000 | testw | 5 | 200 | 0.6126 | 0.01527 | completed | single 7x7 convolution with coordinate attention; MSE at best PCC |
 | formal-007 | 2026-12-19 | wheat2000 | testw | 5 | 150 | 0.6068 | 0.01610 | completed | full PCAGP; LR 0.00009; same local evaluation |
 | formal-008 | 2026-12-19 | wheat2000 | testw | 5 | 150 | 0.5788 | 0.01578 | completed | no CA; LR 0.00009; same local evaluation |
+| formal-009 | 2026-12-19 | wheat2000 | testw | 5 | 200 | 0.6133 | 0.01461 | completed | full PCAGP; LR 0.00009; controlled comparison |
+| formal-010 | 2026-12-19 | wheat2000 | testw | 5 | 200 | 0.6095 | 0.01516 | completed | no CA; LR 0.00009; controlled comparison |

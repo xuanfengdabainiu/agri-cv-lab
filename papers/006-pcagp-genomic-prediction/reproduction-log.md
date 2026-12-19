@@ -83,3 +83,15 @@
 - `formal-008` completed 750 epochs across five folds in 1026.3 seconds. Verified final metrics, 150 rows per fold, `TRAINING_COMPLETE`, and empty stderr. Mean best PCC 0.578750, corresponding mean MSE 0.0157764.
 - Full-minus-no-CA PCC gap: 0.02810 (paper TW: 0.0263; previous local 200-epoch runs: 0.00357). MSE is slightly higher for the full model in the new runs. The joint epoch/LR change is not an isolated causal explanation; seed sensitivity and evaluation limitations remain.
 - Next: repeat across seeds with independent epoch-selection validation, or isolate the effect of BN separately.
+
+## 2026-12-19 - Learning-rate and epoch-budget comparison
+
+- Started `formal-009` (full PCAGP), 200 epochs per fold, LR 0.00009, batch 32, seed 2023, five folds, trait `testw`, using `scripts/formal_train_resume.py` and `D:/conda_envs/pcagp-repro`.
+- PID 176620; output `D:/science-data/runs/pcagp/formal-009-pcagp-e200-lr9e5`. The only intended change relative to formal-002 is learning rate; relative to formal-007 it is epoch budget.
+- After completion, run no-CA under the same configuration. Compare both epoch budgets and both learning rates, using existing epoch logs for the 150-epoch prefix.
+- `formal-009` completed all 1000 epochs in 1435.0 seconds, mean best PCC 0.613252 and MSE 0.0146133. Verified final metrics, 200 rows per fold and empty stderr.
+- Started `formal-010` (no-CA), all other settings unchanged; PID 197920 and output `D:/science-data/runs/pcagp/formal-010-no-ca-e200-lr9e5`.
+- `formal-010` completed all 1000 epochs in 1147.1 seconds, mean best PCC 0.609479 and MSE 0.0151593. Verified final metrics, 200 rows per fold, `TRAINING_COMPLETE`, and empty stderr. A transient MSE of 0.49417 at fold 2 epoch 50 recovered to 0.01395 at epoch 100.
+- Compared four epoch/LR combinations in `results/experiment-summary.md`. At 200 epochs, both learning rates yield similar mean PCC; extending lower-LR runs from 150 to 200 is associated with a larger gain for no-CA. Separate runs can vary even at the same seed because deterministic GPU execution was not enforced. No causal or significance claim is made.
+- Next: compare matched prefixes and repeat with multiple seeds and an independent validation protocol.
+- Also computed the 150-epoch prefixes of formal-009/010 from progress logs: full PCC 0.611097 and no-CA 0.603642; within-run gains to epoch 200 are 0.002154 and 0.005836. This indicates run-to-run variability contributes to the difference from formal-007/008.
