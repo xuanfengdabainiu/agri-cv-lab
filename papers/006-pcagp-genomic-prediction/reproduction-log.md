@@ -95,3 +95,9 @@
 - Compared four epoch/LR combinations in `results/experiment-summary.md`. At 200 epochs, both learning rates yield similar mean PCC; extending lower-LR runs from 150 to 200 is associated with a larger gain for no-CA. Separate runs can vary even at the same seed because deterministic GPU execution was not enforced. No causal or significance claim is made.
 - Next: compare matched prefixes and repeat with multiple seeds and an independent validation protocol.
 - Also computed the 150-epoch prefixes of formal-009/010 from progress logs: full PCC 0.611097 and no-CA 0.603642; within-run gains to epoch 200 are 0.002154 and 0.005836. This indicates run-to-run variability contributes to the difference from formal-007/008.
+
+## 2026-12-19 - Repeat with training seed 42
+
+- Added `PCAGP_SPLIT_SEED`, defaulting to the training seed to preserve previous behavior. For this repeat, keep the fold split at 2023 and change the training seed to 42.
+- Started `formal-011` (full PCAGP), 150 epochs, LR 0.00009, batch 32, five folds, TW, training seed 42, split seed 2023, using `scripts/formal_train_resume.py` in `D:/conda_envs/pcagp-repro`.
+- PID 187280; output `D:/science-data/runs/pcagp/formal-011-paper-pcagp-seed42`. Next: run no-CA with the same settings after completion. This repeat retains the existing held-out-fold epoch-selection protocol for comparison.
