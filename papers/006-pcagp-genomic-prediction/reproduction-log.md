@@ -42,3 +42,10 @@
 - Fold best PCC: 0.6270, 0.6215, 0.5494, 0.5879, 0.6190. Mean PCC: 0.60096; mean MSE at best PCC: 0.01466.
 - Full PCAGP had higher PCC (0.61389), but the single-kernel model had lower MSE (0.01466 versus 0.01555). The held-out folds also serve for epoch selection, so these are not independent test estimates.
 - Next: evaluate single 5x5 and 7x7 variants under the same settings.
+
+## 2026-12-19 - Single 5x5 ablation started
+
+- Started `formal-005` using `scripts/formal_train_resume.py` in `D:/conda_envs/pcagp-repro`, with `PCAGP_VARIANT=single_5`, trait `testw`, seed 2023, batch size 32, and 200 epochs per fold across five folds.
+- Retained coordinate attention and the same 48 output channels as the single 3x3 variant. Only the convolution kernel size changes.
+- Output directory: `D:/science-data/runs/pcagp/formal-005-single5-e200`. PID 182956. Per-epoch progress, logs, and checkpoints are saved locally.
+- Next: confirm completion and compare metrics before running the single 7x7 variant.
