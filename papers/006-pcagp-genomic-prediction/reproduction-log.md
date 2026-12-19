@@ -71,3 +71,10 @@
 - Verified genotype and phenotype checksums; downloaded the six-trait candidate table to the D drive and compared the `testw` column row by row using PowerShell `Import-Csv`: all 2000 values match. Genotype row identity remains unverified.
 - Recomputed each run's best PCC and corresponding MSE using only epochs 1-150 from existing `progress.csv` records. No new training; results and limitations are in `results/paper-protocol-audit.md`.
 - Next: controlled paper-setting reruns at 150 epochs and LR 0.00009; then isolate BN and improve evaluation design.
+
+## 2026-12-19 - Paper-setting controlled reruns
+
+- Added configurable `PCAGP_LR` to `scripts/formal_train_resume.py`, retaining its previous default of 0.0001.
+- Started `formal-007` (full PCAGP) with 150 epochs per fold, LR 0.00009, batch 32, seed 2023, five folds, trait `testw`, environment `D:/conda_envs/pcagp-repro`. PID 169244; output `D:/science-data/runs/pcagp/formal-007-paper-pcagp-e150`.
+- The model, data, and evaluation protocol remain unchanged; this tests the joint change in epoch budget and learning rate, not BN or strict independent evaluation.
+- Planned next run: no-CA with identical settings, after the full model finishes.
