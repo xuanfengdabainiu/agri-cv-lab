@@ -78,3 +78,15 @@ Ridge regression using the same five outer folds (seed 2023) and inner three-fol
 | Mean | 0.6188 | 0.6069 | 0.01273 | 0.01516 |
 
 Ridge outperforms PCAGP on both metrics in all five matched outer folds. PCAGP selected epochs on a 20% internal validation subset and refit on all outer-training samples before testing; ridge used internal three-fold tuning. Both used outer-training target ranges for MSE. Raw MSE: ridge 0.618311 versus PCAGP 0.736751. Runtime: 25.15 seconds CPU versus 1855.22 seconds GPU, including selection. This supports a strong linear baseline for this specific TW dataset and split, not a general claim that deep learning is inferior. Verified 2000 unique predictions and identical fold assignments. PCAGP output: `D:/science-data/runs/pcagp/strict-pcagp-001`.
+
+## Random forest baseline
+
+Random forest used the same outer folds, 100 trees, minimum leaf size 2, and inner three-fold selection of max_features. All folds selected 0.02. Output: `D:/science-data/runs/pcagp/rf-001-nested`.
+
+| Model | Outer PCC | Normalized MSE | Wall time (s) |
+|---|---:|---:|---:|
+| Ridge | 0.618786 | 0.012731 | 25.15 |
+| Random forest | 0.598949 | 0.013485 | 94.66 |
+| PCAGP | 0.606938 | 0.015160 | 1855.22 |
+
+Ridge leads both metrics. RF has lower PCC than PCAGP but lower MSE. Runtime includes data loading and model selection on different computing devices (CPU for ridge/RF and GPU for PCAGP). The RF search is limited; these results do not establish universal model rankings.

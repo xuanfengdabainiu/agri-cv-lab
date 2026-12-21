@@ -128,3 +128,10 @@
 - `strict-pcagp-001` completed all five folds, selected epochs 50, 89, 82, 73, 140; elapsed 1855.22 seconds. Mean test PCC 0.606938, normalized MSE 0.0151605, raw MSE 0.736751. Empty stderr; verified 2000 unique predictions and zero outer-fold assignment mismatches against ridge.
 - Ridge PCC 0.618786 and MSE 0.0127306 are better on all five matched folds (both metrics). Both approaches used training-only selection and scaling; inner selection procedures differ (three-fold ridge versus single-holdout PCAGP). This is one trait and one outer split, not universal superiority.
 - Next: test another traditional nonlinear baseline or repeat independent evaluation on other traits after data correspondence checks.
+
+## 2026-12-21 - Random forest baseline
+
+- Added `scripts/random_forest_baseline.py`. Run with `--data-dir D:/science-data/datasets/pcagp --run-dir D:/science-data/runs/pcagp/rf-pilot-001 --trees 20 --pilot`; inner-fold fit timings 0.7 and 0.8 seconds, no outer evaluation.
+- Formal run: same script, `--run-dir D:/science-data/runs/pcagp/rf-001-nested --trees 100 --jobs 8`, using `pcagp-repro` on CPU. Five outer folds seed 2023, three inner folds select max_features (sqrt or 0.02) by raw MSE; min_samples_leaf=2, forest seed 2023. All folds selected 0.02. No outer-test tuning.
+- Completed in 94.66 seconds, PCC 0.598949, normalized MSE 0.0134854 (outer-training range), raw MSE 0.654897. Verified 2000 unique held-out predictions and no fold mismatches with ridge. All outputs stored on D drive.
+- Ridge remains best on both mean metrics; RF has lower PCC but lower MSE than strict PCAGP. Results concern this configuration, trait and split only. Next: evaluate XGBoost under independent outer testing.

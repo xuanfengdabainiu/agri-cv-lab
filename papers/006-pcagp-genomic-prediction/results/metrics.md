@@ -20,3 +20,5 @@
 | ridge-001 | 2026-12-19 | wheat2000 | testw | 5 | - | 0.6188 | 0.01273 | completed | linear ridge, inner 3-fold tuning; outer-training target range for MSE |
 | strict-smoke-001 | 2026-12-19 | wheat2000 | testw | 5 | 1 | - | - | passed | independent evaluation pipeline check only |
 | strict-pcagp-001 | 2026-12-19 | wheat2000 | testw | 5 | 150 | 0.6069 | 0.01516 | completed | inner holdout selection (max 150); refit selected epochs; independent outer test |
+| rf-pilot-001 | 2026-12-21 | wheat2000 | testw | - | - | - | - | passed | 20 trees, inner-fold timing only; no outer evaluation |
+| rf-001 | 2026-12-21 | wheat2000 | testw | 5 | - | 0.5989 | 0.01349 | completed | 100 trees, inner 3-fold tuning, independent outer test |
