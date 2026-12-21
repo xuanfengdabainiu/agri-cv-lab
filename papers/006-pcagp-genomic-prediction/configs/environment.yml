@@ -12,3 +12,5 @@ dependencies:
   - pandas
   - scikit-learn
   - pip
+  - pip:
+      - xgboost==2.1.4

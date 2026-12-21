@@ -135,3 +135,11 @@
 - Formal run: same script, `--run-dir D:/science-data/runs/pcagp/rf-001-nested --trees 100 --jobs 8`, using `pcagp-repro` on CPU. Five outer folds seed 2023, three inner folds select max_features (sqrt or 0.02) by raw MSE; min_samples_leaf=2, forest seed 2023. All folds selected 0.02. No outer-test tuning.
 - Completed in 94.66 seconds, PCC 0.598949, normalized MSE 0.0134854 (outer-training range), raw MSE 0.654897. Verified 2000 unique held-out predictions and no fold mismatches with ridge. All outputs stored on D drive.
 - Ridge remains best on both mean metrics; RF has lower PCC but lower MSE than strict PCAGP. Results concern this configuration, trait and split only. Next: evaluate XGBoost under independent outer testing.
+
+## 2026-12-21 - XGBoost baseline
+
+- Installed `xgboost==2.1.4` in `pcagp-repro` (paper version), added to environment configuration. Script `scripts/xgboost_baseline.py`.
+- Pilot `--data-dir D:/science-data/datasets/pcagp --run-dir D:/science-data/runs/pcagp/xgb-pilot-001 --trees 20 --pilot`: depth 3/5 inner fits took 2.6/2.5 seconds; no outer-test evaluation.
+- Formal run with `--run-dir D:/science-data/runs/pcagp/xgb-001-nested --trees 100 --jobs 8` and same data directory. Outer and inner fold seeds 2023, inner three-fold raw MSE selects depth 3 or 5; all selected 5. Learning rate 0.05, subsample 0.8, colsample_bytree 0.05, max_bin 16, histogram CPU algorithm, seed 2023.
+- Completed in 267.72 seconds, PCC 0.601841, normalized MSE 0.0132266, raw MSE 0.642490. Verified 2000 unique predictions with identical fold assignment to ridge. Raw outputs remain on D drive.
+- Ridge leads all four local models on both metrics for TW. XGBoost is slightly ahead of RF on both metrics; PCAGP ranks second by PCC but last by MSE. Limited tuning, fixed split and uncertain genotype row identity prevent wider conclusions. Next: expand to verified additional traits or repeat outer splits.

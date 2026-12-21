@@ -90,3 +90,16 @@ Random forest used the same outer folds, 100 trees, minimum leaf size 2, and inn
 | PCAGP | 0.606938 | 0.015160 | 1855.22 |
 
 Ridge leads both metrics. RF has lower PCC than PCAGP but lower MSE. Runtime includes data loading and model selection on different computing devices (CPU for ridge/RF and GPU for PCAGP). The RF search is limited; these results do not establish universal model rankings.
+
+## Four-model independent test comparison
+
+XGBoost 2.1.4 with 100 trees and inner three-fold selection of depth 3 versus 5 selected depth 5 in all folds. Verified 2000 unique predictions and identical outer folds. Raw MSE 0.642490; other outputs in `D:/science-data/runs/pcagp/xgb-001-nested`.
+
+| Model | Outer PCC | Normalized MSE | Wall time (s) |
+|---|---:|---:|---:|
+| Ridge | 0.618786 | 0.012731 | 25.15 |
+| Random forest | 0.598949 | 0.013485 | 94.66 |
+| XGBoost | 0.601841 | 0.013227 | 267.72 |
+| PCAGP | 0.606938 | 0.015160 | 1855.22 |
+
+Ridge leads both metrics; XGBoost slightly improves on RF, whereas PCAGP has higher PCC than both tree models but higher MSE. The comparison is on identical outer test folds, with selection confined to training data, but tuning budgets differ and CPU/GPU timings are descriptive. These findings apply to the local TW dataset and fixed split only, not all genomic prediction tasks.

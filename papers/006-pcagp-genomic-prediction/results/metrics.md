@@ -22,3 +22,5 @@
 | strict-pcagp-001 | 2026-12-19 | wheat2000 | testw | 5 | 150 | 0.6069 | 0.01516 | completed | inner holdout selection (max 150); refit selected epochs; independent outer test |
 | rf-pilot-001 | 2026-12-21 | wheat2000 | testw | - | - | - | - | passed | 20 trees, inner-fold timing only; no outer evaluation |
 | rf-001 | 2026-12-21 | wheat2000 | testw | 5 | - | 0.5989 | 0.01349 | completed | 100 trees, inner 3-fold tuning, independent outer test |
+| xgb-pilot-001 | 2026-12-21 | wheat2000 | testw | - | - | - | - | passed | 20 trees, inner-fold timing only |
+| xgb-001 | 2026-12-21 | wheat2000 | testw | 5 | - | 0.6018 | 0.01323 | completed | 100 trees, inner 3-fold depth tuning, independent outer test |
